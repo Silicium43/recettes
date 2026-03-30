@@ -1,0 +1,5852 @@
+[
+  {
+    "id": "1",
+    "titre": "Pâtes à la carbonara",
+    "temps_preparation_minutes": 20,
+    "regimes": [],
+    "allergenes": [
+      "Gluten",
+      "Œuf",
+      "Lactose"
+    ],
+    "materiel": [
+      "Casserole",
+      "Poêle",
+      "Saladier",
+      "Passoire"
+    ],
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Spaghetti",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Lardons fumés",
+        "quantite": 150,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Œufs entiers",
+        "quantite": 2,
+        "unite": "pièce",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Jaunes d'œufs",
+        "quantite": 2,
+        "unite": "pièce",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Pecorino râpé",
+        "quantite": 60,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Poivre noir moulu",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "1. Porter 2L d'eau salée à ébullition dans la casserole.",
+      "2. Fouetter les œufs entiers, les jaunes et le pecorino dans le saladier. Poivrer généreusement. Réserver.",
+      "3. Cuire les lardons à sec dans la poêle à feu moyen, 5 min, jusqu'à ce qu'ils soient dorés. Éteindre le feu.",
+      "4. Cuire les spaghetti 9 min (al dente). Réserver 1 louche d'eau de cuisson avant d'égoutter.",
+      "5. Verser les pâtes chaudes dans la poêle avec les lardons (feu éteint). Mélanger 30 sec.",
+      "6. Ajouter la crème œuf-pecorino. Mélanger rapidement en ajoutant l'eau de cuisson cuillère par cuillère pour obtenir une sauce crémeuse. Servir immédiatement."
+    ]
+  },
+  {
+    "id": "2",
+    "titre": "Soupe de lentilles corail aux épices",
+    "temps_preparation_minutes": 30,
+    "regimes": [
+      "Végétalien",
+      "Sans gluten"
+    ],
+    "allergenes": [],
+    "materiel": [
+      "Casserole",
+      "Mixeur plongeant"
+    ],
+    "portions_de_base": 4,
+    "ingredients": [
+      {
+        "nom": "Lentilles corail",
+        "quantite": 250,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Carottes",
+        "quantite": 2,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Ail",
+        "quantite": 2,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Lait de coco",
+        "quantite": 200,
+        "unite": "ml",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Cumin moulu",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Curcuma",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Coriandre moulue",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile",
+        "quantite": 2,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Eau",
+        "quantite": 1000,
+        "unite": "ml",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "1. Éplucher et émincer l'oignon, l'ail. Éplucher et couper les carottes en rondelles.",
+      "2. Faire chauffer l'huile dans la casserole à feu moyen. Faire revenir l'oignon et l'ail 3 min.",
+      "3. Ajouter cumin, curcuma, coriandre. Mélanger 1 min pour torréfier les épices.",
+      "4. Ajouter les carottes et les lentilles. Bien enrober des épices, 1 min.",
+      "5. Verser 1L d'eau. Porter à ébullition puis baisser à feu doux. Cuire 20 min à couvert.",
+      "6. Ajouter le lait de coco. Mixer jusqu'à obtenir une texture lisse. Saler, ajuster les épices. Servir chaud."
+    ]
+  },
+  {
+    "id": "4",
+    "titre": "Omelette aux champignons et fromage",
+    "temps_preparation_minutes": 15,
+    "regimes": [
+      "Végétarien",
+      "Sans gluten"
+    ],
+    "allergenes": [
+      "Œuf",
+      "Lactose"
+    ],
+    "materiel": [
+      "Poêle antiadhésive",
+      "Saladier",
+      "Fourchette"
+    ],
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Œufs",
+        "quantite": 4,
+        "unite": "pièce",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Champignons de Paris",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Gruyère râpé",
+        "quantite": 60,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Échalote",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Persil plat frais",
+        "quantite": 5,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Beurre",
+        "quantite": 20,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Poivre",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "1. Émincer l'échalote et les champignons. Ciseler le persil.",
+      "2. Faire fondre la moitié du beurre à feu vif. Faire sauter les champignons avec l'échalote 5 min jusqu'à évaporation. Saler, poivrer. Réserver hors de la poêle.",
+      "3. Battre les œufs énergiquement avec sel et poivre dans le saladier.",
+      "4. Faire fondre le reste du beurre à feu moyen dans la poêle. Verser les œufs battus.",
+      "5. Remuer délicatement les œufs avec une spatule 1 min. Laisser coaguler la base sans toucher.",
+      "6. Déposer les champignons et le gruyère sur une moitié de l'omelette. Plier en deux. Servir immédiatement avec le persil ciselé."
+    ]
+  },
+  {
+    "id": "5",
+    "titre": "Saumon en papillote, courgette et citron",
+    "temps_preparation_minutes": 25,
+    "regimes": [
+      "Sans gluten"
+    ],
+    "allergenes": [
+      "Poisson"
+    ],
+    "materiel": [
+      "Four",
+      "Papier cuisson",
+      "Plaque de cuisson"
+    ],
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Pavés de saumon",
+        "quantite": 2,
+        "unite": "pièce",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Courgette",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Citron",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Aneth frais",
+        "quantite": 5,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Huile",
+        "quantite": 2,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Poivre",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "1. Préchauffer le four à 180°C.",
+      "2. Couper la courgette en fins rubans à l'économe. Trancher le citron en rondelles.",
+      "3. Découper 2 grandes feuilles de papier cuisson. Former un lit de courgettes au centre de chaque feuille.",
+      "4. Poser un pavé de saumon sur les courgettes. Saler, poivrer, arroser d'huile.",
+      "5. Ajouter 2 rondelles de citron et l'aneth sur chaque pavé.",
+      "6. Refermer hermétiquement chaque papillote en repliant les bords. Enfourner 15 min.",
+      "7. Servir directement dans la papillote, ouverte à table."
+    ]
+  },
+  {
+    "id": "6",
+    "titre": "Gratin de courgettes au chèvre",
+    "temps_preparation_minutes": 40,
+    "regimes": [
+      "Végétarien",
+      "Sans gluten"
+    ],
+    "allergenes": [
+      "Lactose",
+      "Œuf"
+    ],
+    "materiel": [
+      "Plat à gratin",
+      "Four",
+      "Saladier"
+    ],
+    "portions_de_base": 4,
+    "ingredients": [
+      {
+        "nom": "Courgettes",
+        "quantite": 800,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Bûche de chèvre",
+        "quantite": 150,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Crème fraîche entière",
+        "quantite": 20,
+        "unite": "cl",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Œufs",
+        "quantite": 2,
+        "unite": "pièce",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Thym séché",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile",
+        "quantite": 2,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Poivre",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "1. Préchauffer le four à 180°C. Laver et couper les courgettes en rondelles de 5mm.",
+      "2. Faire revenir les courgettes à l'huile dans une poêle à feu vif, 5 min. Saler, poivrer. Égoutter l'excès d'eau.",
+      "3. Battre les œufs avec la crème fraîche dans le saladier. Saler, poivrer, ajouter le thym.",
+      "4. Disposer les courgettes dans le plat à gratin. Verser l'appareil œuf-crème.",
+      "5. Trancher le chèvre en rondelles. Les répartir sur le dessus.",
+      "6. Enfourner 25 min jusqu'à ce que le dessus soit doré. Servir chaud ou tiède."
+    ]
+  },
+  {
+    "id": "8",
+    "titre": "Crème de poireaux et pomme de terre",
+    "temps_preparation_minutes": 35,
+    "regimes": [
+      "Végétarien",
+      "Sans gluten"
+    ],
+    "allergenes": [
+      "Lactose"
+    ],
+    "materiel": [
+      "Casserole",
+      "Mixeur plongeant",
+      "Couteau"
+    ],
+    "portions_de_base": 4,
+    "ingredients": [
+      {
+        "nom": "Poireaux",
+        "quantite": 3,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Pommes de terre",
+        "quantite": 400,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Crème fraîche",
+        "quantite": 10,
+        "unite": "cl",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Beurre",
+        "quantite": 30,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Bouillon de légumes",
+        "quantite": 1000,
+        "unite": "ml",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Noix de muscade",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Poivre",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "1. Fendre les poireaux en deux, bien laver sous l'eau pour enlever la terre. Émincer les parties blanches et vert tendre. Éplucher et couper les pommes de terre en cubes. Émincer l'oignon.",
+      "2. Faire fondre le beurre dans la casserole à feu moyen. Faire suer l'oignon et les poireaux 5 min sans les colorer.",
+      "3. Ajouter les cubes de pomme de terre. Mélanger 1 min.",
+      "4. Verser le bouillon. Porter à ébullition puis cuire à feu doux 20 min à couvert.",
+      "5. Mixer finement. Ajouter la crème fraîche, la muscade, sel et poivre. Mixer à nouveau 30 sec.",
+      "6. Rectifier l'assaisonnement. Servir chaud avec une noisette de crème."
+    ]
+  },
+  {
+    "id": "10",
+    "titre": "Dal de pois chiches au lait de coco",
+    "temps_preparation_minutes": 30,
+    "regimes": [
+      "Végétalien",
+      "Sans gluten"
+    ],
+    "allergenes": [],
+    "materiel": [
+      "Casserole",
+      "Couteau"
+    ],
+    "portions_de_base": 4,
+    "ingredients": [
+      {
+        "nom": "Pois chiches en conserve",
+        "quantite": 480,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Tomates pelées en conserve",
+        "quantite": 400,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Lait de coco",
+        "quantite": 200,
+        "unite": "ml",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Ail",
+        "quantite": 3,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Gingembre frais",
+        "quantite": 15,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Épinards frais",
+        "quantite": 100,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Garam masala",
+        "quantite": 2,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Curcuma",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Piment doux",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile",
+        "quantite": 2,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "1. Émincer l'oignon, l'ail. Râper le gingembre. Égoutter et rincer les pois chiches.",
+      "2. Chauffer l'huile à feu moyen dans la casserole. Faire revenir l'oignon 4 min jusqu'à transparence.",
+      "3. Ajouter l'ail et le gingembre. Cuire 1 min en remuant.",
+      "4. Incorporer le garam masala, le curcuma, le piment. Torréfier les épices 1 min sans cesser de remuer.",
+      "5. Ajouter les tomates pelées en les écrasant. Cuire 5 min à feu moyen.",
+      "6. Ajouter les pois chiches et le lait de coco. Laisser mijoter 12 min à feu doux à couvert.",
+      "7. Incorporer les épinards frais. Mélanger jusqu'à ce qu'ils soient tombés, 2 min. Saler. Servir avec du riz."
+    ]
+  },
+  {
+    "id": "11",
+    "titre": "Oyakodon (Riz poulet œufs japonais)",
+    "temps_preparation_minutes": 25,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz blanc japonais",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Blanc de poulet",
+        "quantite": 250,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Œufs entiers",
+        "quantite": 3,
+        "unite": "pièce",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Sauce soja",
+        "quantite": 3,
+        "unite": "c.à.s",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Mirin",
+        "quantite": 2,
+        "unite": "c.à.s",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Sucre",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Huile",
+        "quantite": 1,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Lancer la cuisson du riz au cuiseur à riz selon les indications de l'appareil.",
+      "Émincer finement l'oignon et couper le poulet en petites bouchées.",
+      "Dans une poêle, chauffer l'huile et faire revenir l'oignon 3 minutes.",
+      "Ajouter le poulet, la sauce soja, le mirin, le sucre et 80 ml d'eau. Cuire 5 minutes.",
+      "Battre légèrement les œufs (ne pas trop mélanger) et les verser sur le poulet.",
+      "Couvrir et cuire 1 à 2 minutes jusqu'à ce que les œufs soient mi-cuits.",
+      "Servir directement sur le riz chaud en bol."
+    ]
+  },
+  {
+    "id": "12",
+    "titre": "Gyudon (Riz au bœuf sauté japonais)",
+    "temps_preparation_minutes": 20,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz blanc japonais",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Bœuf haché",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Sauce soja",
+        "quantite": 4,
+        "unite": "c.à.s",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Mirin",
+        "quantite": 3,
+        "unite": "c.à.s",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Sucre",
+        "quantite": 1,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Gingembre en poudre",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      }
+    ],
+    "etapes": [
+      "Lancer la cuisson du riz au cuiseur à riz.",
+      "Émincer l'oignon en fines lamelles.",
+      "Dans une poêle sans matière grasse, faire revenir l'oignon 3 minutes.",
+      "Ajouter le bœuf haché et cuire en l'émiettant jusqu'à coloration.",
+      "Verser la sauce soja, le mirin, le sucre, le gingembre et 100 ml d'eau.",
+      "Laisser mijoter 5 minutes jusqu'à ce que la sauce réduise légèrement.",
+      "Disposer généreusement sur les bols de riz chaud et servir."
+    ]
+  },
+  {
+    "id": "13",
+    "titre": "Katsu Poulet Air Fryer sur Riz",
+    "temps_preparation_minutes": 30,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz blanc",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Blanc de poulet",
+        "quantite": 2,
+        "unite": "pièce",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Chapelure panko",
+        "quantite": 80,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Farine",
+        "quantite": 50,
+        "unite": "g",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Œufs entiers",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Sauce tonkatsu (ou ketchup + sauce Worcestershire)",
+        "quantite": 3,
+        "unite": "c.à.s",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Poivre",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Lancer le riz au cuiseur à riz.",
+      "Aplatir légèrement les blancs de poulet entre deux feuilles de film alimentaire.",
+      "Saler et poivrer le poulet. Passer chaque blanc dans la farine, puis l'œuf battu, puis le panko.",
+      "Préchauffer l'air fryer à 200°C. Vaporiser légèrement le poulet d'huile.",
+      "Cuire 10 à 12 minutes en retournant à mi-cuisson jusqu'à ce que la panure soit bien dorée.",
+      "Couper le poulet en tranches et servir sur le riz avec la sauce tonkatsu."
+    ]
+  },
+  {
+    "id": "14",
+    "titre": "Poulet Teriyaki au Cuiseur à Riz",
+    "temps_preparation_minutes": 35,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz blanc",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Cuisse de poulet désossée",
+        "quantite": 2,
+        "unite": "pièce",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Sauce soja",
+        "quantite": 4,
+        "unite": "c.à.s",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Mirin",
+        "quantite": 3,
+        "unite": "c.à.s",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Sucre",
+        "quantite": 1,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Gousses d'ail",
+        "quantite": 2,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Huile",
+        "quantite": 1,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Mélanger la sauce soja, le mirin et le sucre pour préparer la marinade teriyaki.",
+      "Faire mariner le poulet dans cette sauce pendant au moins 15 minutes.",
+      "Lancer la cuisson du riz au cuiseur à riz.",
+      "Faire chauffer l'huile dans une poêle, ajouter l'ail haché et le poulet côté peau en dessous.",
+      "Cuire 5 minutes, retourner, puis verser le reste de marinade.",
+      "Laisser caraméliser 5 minutes à feu moyen en arrosant régulièrement le poulet.",
+      "Couper en tranches et servir sur le riz avec la sauce de la poêle."
+    ]
+  },
+  {
+    "id": "15",
+    "titre": "Chahan (Riz Sauté Japonais)",
+    "temps_preparation_minutes": 15,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz cuit (de la veille)",
+        "quantite": 400,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Œufs entiers",
+        "quantite": 2,
+        "unite": "pièce",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Jambon tranché",
+        "quantite": 100,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Sauce soja",
+        "quantite": 2,
+        "unite": "c.à.s",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile de sésame",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Huile",
+        "quantite": 2,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Couper le jambon en petits dés et émincer l'oignon.",
+      "Chauffer l'huile à feu très vif dans une grande poêle ou un wok.",
+      "Faire revenir l'oignon 2 minutes, ajouter le jambon et mélanger.",
+      "Pousser tout sur les côtés, casser les œufs au centre et les brouiller rapidement.",
+      "Ajouter le riz et mélanger énergiquement pendant 3 minutes à feu vif.",
+      "Assaisonner avec la sauce soja, le sel et l'huile de sésame. Bien mélanger et servir."
+    ]
+  },
+  {
+    "id": "16",
+    "titre": "Curry Japonais Poulet et Pommes de Terre",
+    "temps_preparation_minutes": 40,
+    "portions_de_base": 3,
+    "ingredients": [
+      {
+        "nom": "Riz blanc",
+        "quantite": 400,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Blanc de poulet",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Pommes de terre",
+        "quantite": 3,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Carottes",
+        "quantite": 2,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Roux de curry japonais (bloc)",
+        "quantite": 100,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile",
+        "quantite": 1,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Lancer la cuisson du riz au cuiseur à riz.",
+      "Couper le poulet en bouchées, les pommes de terre et carottes en gros cubes, émincer l'oignon.",
+      "Faire revenir l'oignon dans l'huile dans une grande casserole 3 minutes.",
+      "Ajouter le poulet et dorer 3 minutes, puis incorporer les légumes.",
+      "Verser 600 ml d'eau et porter à ébullition. Réduire le feu et cuire 15 minutes.",
+      "Hors du feu, ajouter les blocs de roux et mélanger jusqu'à dissolution.",
+      "Remettre sur feu doux et laisser épaissir 5 minutes en remuant. Servir sur le riz."
+    ]
+  },
+  {
+    "id": "17",
+    "titre": "Udon Sautés au Poulet et Légumes",
+    "temps_preparation_minutes": 20,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Nouilles udon (précuites)",
+        "quantite": 400,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Blanc de poulet",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Poivron rouge",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Sauce soja",
+        "quantite": 3,
+        "unite": "c.à.s",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Sauce Worcestershire",
+        "quantite": 1,
+        "unite": "c.à.s",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile de sésame",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile",
+        "quantite": 1,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Couper le poulet en lamelles, le poivron en lanières et émincer l'oignon.",
+      "Chauffer l'huile à feu vif dans une grande poêle.",
+      "Faire revenir le poulet jusqu'à coloration, puis ajouter les légumes et cuire 3 minutes.",
+      "Ajouter les udon et les détacher délicatement à l'aide de baguettes ou d'une spatule.",
+      "Assaisonner avec la sauce soja et la Worcestershire. Sauter à feu vif 2 minutes.",
+      "Terminer avec l'huile de sésame, mélanger et servir immédiatement."
+    ]
+  },
+  {
+    "id": "19",
+    "titre": "Soupe Miso Rapide au Tofu",
+    "temps_preparation_minutes": 10,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Tofu ferme",
+        "quantite": 150,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Pâte miso",
+        "quantite": 2,
+        "unite": "c.à.s",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Dashi en poudre (ou bouillon de légumes)",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Oignons verts (ciboule)",
+        "quantite": 2,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Algues wakame séchées",
+        "quantite": 5,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      }
+    ],
+    "etapes": [
+      "Faire tremper les algues wakame dans de l'eau froide 5 minutes, puis égoutter.",
+      "Porter 500 ml d'eau à frémissement dans une casserole. Ajouter le dashi.",
+      "Couper le tofu en petits cubes et les ajouter à la soupe.",
+      "Hors du feu, délayer la pâte miso dans une louche de soupe chaude, puis verser dans la casserole.",
+      "Ne jamais faire bouillir la soupe après ajout du miso pour préserver ses arômes.",
+      "Servir dans des bols avec les algues et les oignons verts émincés."
+    ]
+  },
+  {
+    "id": "21",
+    "titre": "Pâtes Carbonara Classiques",
+    "temps_preparation_minutes": 20,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Spaghetti",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Lardons fumés",
+        "quantite": 150,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Œufs entiers",
+        "quantite": 2,
+        "unite": "pièce",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Jaunes d'œufs",
+        "quantite": 2,
+        "unite": "pièce",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Parmesan râpé",
+        "quantite": 60,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Poivre noir",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Cuire les spaghetti dans une grande casserole d'eau bouillante salée selon le temps indiqué (al dente).",
+      "Dans une poêle, faire revenir les lardons à sec jusqu'à ce qu'ils soient croustillants. Réserver.",
+      "Mélanger dans un bol les œufs entiers, les jaunes, le parmesan râpé et un peu de poivre.",
+      "Égoutter les pâtes en conservant une louche d'eau de cuisson.",
+      "Hors du feu, verser les pâtes dans la poêle des lardons. Ajouter la crème d'œufs et mélanger rapidement.",
+      "Ajouter un peu d'eau de cuisson pour détendre la sauce et obtenir une consistance crémeuse.",
+      "Servir immédiatement avec du parmesan supplémentaire et beaucoup de poivre."
+    ]
+  },
+  {
+    "id": "22",
+    "titre": "Pâtes Bolognaise Mijotée",
+    "temps_preparation_minutes": 45,
+    "portions_de_base": 3,
+    "ingredients": [
+      {
+        "nom": "Tagliatelles ou spaghetti",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Bœuf haché",
+        "quantite": 350,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Tomates concassées en boîte",
+        "quantite": 400,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Gousses d'ail",
+        "quantite": 3,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Carotte",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Concentré de tomate",
+        "quantite": 2,
+        "unite": "c.à.s",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Herbes de Provence",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": 2,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Émincer l'oignon et l'ail, râper la carotte.",
+      "Faire revenir l'oignon dans l'huile d'olive 3 minutes, ajouter l'ail et la carotte.",
+      "Ajouter la viande hachée et faire dorer en émiettant bien.",
+      "Incorporer le concentré de tomate, les tomates concassées, les herbes et 100 ml d'eau.",
+      "Laisser mijoter à feu doux 25 à 30 minutes, saler en fin de cuisson.",
+      "Cuire les pâtes dans une grande quantité d'eau bouillante salée. Égoutter.",
+      "Mélanger les pâtes à la sauce et servir avec du parmesan râpé."
+    ]
+  },
+  {
+    "id": "23",
+    "titre": "Pâtes à l'Arrabbiata",
+    "temps_preparation_minutes": 20,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Penne",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Tomates concassées en boîte",
+        "quantite": 400,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Gousses d'ail",
+        "quantite": 4,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Piment rouge séché (flocons)",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Basilic séché",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": 3,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Cuire les penne dans une grande casserole d'eau bouillante salée.",
+      "Pendant ce temps, hacher finement l'ail.",
+      "Faire chauffer l'huile d'olive dans une poêle, ajouter l'ail et les flocons de piment.",
+      "Faire revenir 1 minute sans brûler, puis verser les tomates concassées.",
+      "Ajouter le basilic, saler et laisser mijoter 10 minutes à feu moyen.",
+      "Égoutter les pâtes al dente et les mélanger à la sauce arrabbiata.",
+      "Servir immédiatement avec un filet d'huile d'olive."
+    ]
+  },
+  {
+    "id": "24",
+    "titre": "Pâtes au Pesto Maison",
+    "temps_preparation_minutes": 15,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Trofie ou fusilli",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Basilic frais",
+        "quantite": 40,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Parmesan râpé",
+        "quantite": 50,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Pignons de pin",
+        "quantite": 30,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Gousses d'ail",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": 5,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Cuire les pâtes dans une grande quantité d'eau bouillante salée.",
+      "Dans un mixeur, mettre le basilic, l'ail, les pignons, le parmesan et mixer grossièrement.",
+      "Ajouter l'huile d'olive en filet tout en mixant jusqu'à obtenir une pâte crémeuse. Saler.",
+      "Réserver une louche d'eau de cuisson avant d'égoutter les pâtes.",
+      "Mélanger les pâtes avec le pesto, ajouter un peu d'eau de cuisson pour fluidifier.",
+      "Servir avec des copeaux de parmesan supplémentaires."
+    ]
+  },
+  {
+    "id": "25",
+    "titre": "Cacio e Pepe",
+    "temps_preparation_minutes": 15,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Spaghetti",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Parmesan râpé",
+        "quantite": 80,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Pecorino ou parmesan supplémentaire",
+        "quantite": 40,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Poivre noir grossièrement moulu",
+        "quantite": 2,
+        "unite": "c.à.c",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Cuire les spaghetti dans une eau bouillante légèrement salée. Réserver 2 louches d'eau de cuisson.",
+      "Dans une poêle sèche, toaster le poivre moulu à feu moyen 1 minute pour libérer ses arômes.",
+      "Verser une louche d'eau de cuisson dans la poêle avec le poivre.",
+      "Mélanger les fromages râpés avec une louche d'eau de cuisson tiède pour former une crème lisse.",
+      "Égoutter les pâtes et les ajouter dans la poêle avec le poivre hors du feu.",
+      "Verser la crème de fromage et mélanger vigoureusement en ajoutant de l'eau de cuisson au besoin.",
+      "Servir immédiatement : la sauce doit être soyeuse et enrober chaque spaghetti."
+    ]
+  },
+  {
+    "id": "26",
+    "titre": "Pâtes au Thon à la Tomate",
+    "temps_preparation_minutes": 15,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Penne ou rigatoni",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Thon en boîte à l'huile",
+        "quantite": 2,
+        "unite": "boîte",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Tomates concassées en boîte",
+        "quantite": 400,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Gousses d'ail",
+        "quantite": 2,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Câpres (optionnel)",
+        "quantite": 1,
+        "unite": "c.à.s",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": 2,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Cuire les pâtes dans une grande quantité d'eau bouillante salée.",
+      "Émincer l'oignon et l'ail. Faire revenir dans l'huile d'olive 3 minutes.",
+      "Égoutter le thon et l'ajouter dans la poêle. Faire sauter 2 minutes.",
+      "Verser les tomates concassées et les câpres. Assaisonner et laisser mijoter 8 minutes.",
+      "Égoutter les pâtes et les mélanger à la sauce.",
+      "Servir sans fromage (le fromage ne se marie pas avec le poisson en cuisine italienne)."
+    ]
+  },
+  {
+    "id": "27",
+    "titre": "One-Pot Pasta Tomate Basilic",
+    "temps_preparation_minutes": 20,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Linguine",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Tomates cerises",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Gousses d'ail",
+        "quantite": 3,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Basilic frais",
+        "quantite": 10,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Parmesan râpé",
+        "quantite": 40,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": 2,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Dans une grande poêle ou casserole, mettre les pâtes crues, les tomates cerises coupées en deux, l'ail émincé et l'oignon émincé.",
+      "Verser 500 ml d'eau froide, l'huile d'olive et une bonne pincée de sel.",
+      "Porter à ébullition à feu vif, puis réduire à feu moyen.",
+      "Cuire en remuant régulièrement jusqu'à ce que l'eau soit absorbée et les pâtes cuites (environ 9 minutes).",
+      "La sauce doit être crémeuse et napper les pâtes. Ajouter un peu d'eau si nécessaire.",
+      "Servir avec les feuilles de basilic frais et le parmesan râpé."
+    ]
+  },
+  {
+    "id": "29",
+    "titre": "Pizza Maison au Four",
+    "temps_preparation_minutes": 40,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Farine",
+        "quantite": 250,
+        "unite": "g",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Levure boulangère sèche",
+        "quantite": 5,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Concentré de tomate",
+        "quantite": 3,
+        "unite": "c.à.s",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Mozzarella râpée",
+        "quantite": 150,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Jambon tranché",
+        "quantite": 100,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": 2,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sucre",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Dissoudre la levure dans 150 ml d'eau tiède avec le sucre. Laisser reposer 5 minutes.",
+      "Mélanger la farine et le sel. Faire un puits et ajouter l'eau avec la levure et l'huile.",
+      "Pétrir jusqu'à obtenir une pâte lisse et non collante. Laisser lever 20 minutes.",
+      "Préchauffer le four à 240°C. Étaler la pâte finement sur une plaque huilée.",
+      "Étaler le concentré de tomate, disposer le jambon et couvrir de mozzarella.",
+      "Cuire 12 à 15 minutes jusqu'à ce que la pâte soit croustillante et le fromage doré."
+    ]
+  },
+  {
+    "id": "30",
+    "titre": "Risotto Parmesan Classique",
+    "temps_preparation_minutes": 35,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz arborio (pour risotto)",
+        "quantite": 180,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Bouillon de légumes ou de poulet",
+        "quantite": 700,
+        "unite": "ml",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Parmesan râpé",
+        "quantite": 80,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Beurre",
+        "quantite": 30,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Vin blanc sec (optionnel)",
+        "quantite": 50,
+        "unite": "ml",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": 1,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Chauffer le bouillon dans une casserole séparée et le maintenir au chaud.",
+      "Dans une grande poêle, faire revenir l'oignon émincé dans l'huile et la moitié du beurre 3 minutes.",
+      "Ajouter le riz et faire nacrer 2 minutes jusqu'à ce qu'il soit translucide.",
+      "Verser le vin blanc (si utilisé) et mélanger jusqu'à évaporation.",
+      "Ajouter le bouillon chaud louche par louche, en remuant constamment et en attendant l'absorption entre chaque louche (environ 18 minutes).",
+      "Quand le riz est al dente, retirer du feu. Incorporer le beurre restant et le parmesan.",
+      "Couvrir 2 minutes, mélanger et servir dans des assiettes creuses."
+    ]
+  },
+  {
+    "id": "31",
+    "titre": "Gratin Dauphinois",
+    "temps_preparation_minutes": 70,
+    "portions_de_base": 4,
+    "ingredients": [
+      {
+        "nom": "Pommes de terre",
+        "quantite": 1000,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Crème liquide entière",
+        "quantite": 300,
+        "unite": "ml",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Lait entier",
+        "quantite": 200,
+        "unite": "ml",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Gousses d'ail",
+        "quantite": 2,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Gruyère râpé",
+        "quantite": 100,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Noix de muscade",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Beurre",
+        "quantite": 20,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Poivre",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Préchauffer le four à 180°C. Frotter un plat à gratin avec l'ail coupé en deux, puis le beurrer.",
+      "Éplucher et trancher les pommes de terre très finement (2-3 mm), sans les rincer.",
+      "Mélanger la crème, le lait, l'ail haché, le sel, le poivre et la muscade.",
+      "Disposer les rondelles de pommes de terre en couches dans le plat en les faisant se chevaucher.",
+      "Verser le mélange crème-lait sur les pommes de terre jusqu'à presque les couvrir.",
+      "Parsemer de gruyère râpé et enfourner pour 55 à 65 minutes. Le gratin est prêt quand une pointe de couteau s'enfonce sans résistance."
+    ]
+  },
+  {
+    "id": "32",
+    "titre": "Hachis Parmentier",
+    "temps_preparation_minutes": 50,
+    "portions_de_base": 4,
+    "ingredients": [
+      {
+        "nom": "Pommes de terre",
+        "quantite": 900,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Bœuf haché",
+        "quantite": 400,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Tomates concassées en boîte",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Lait entier",
+        "quantite": 100,
+        "unite": "ml",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Beurre",
+        "quantite": 40,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Gruyère râpé",
+        "quantite": 80,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Herbes de Provence",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Cuire les pommes de terre épluchées et coupées dans l'eau bouillante salée 20 minutes.",
+      "Faire revenir l'oignon émincé dans une noix de beurre, ajouter la viande et faire dorer.",
+      "Incorporer les tomates concassées et les herbes. Laisser mijoter 10 minutes. Saler.",
+      "Préchauffer le four à 200°C.",
+      "Écraser les pommes de terre cuites avec le beurre et le lait chaud pour obtenir une purée lisse.",
+      "Dans un plat à gratin, disposer la viande en couche, puis recouvrir de purée.",
+      "Parsemer de gruyère et enfourner 20 minutes jusqu'à gratinage doré."
+    ]
+  },
+  {
+    "id": "33",
+    "titre": "Pommes de Terre Rôties Air Fryer",
+    "temps_preparation_minutes": 30,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Pommes de terre",
+        "quantite": 600,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Paprika fumé",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Ail en poudre",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Herbes de Provence",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": 2,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Laver et couper les pommes de terre en quartiers ou en cubes (sans éplucher pour plus de croustillant).",
+      "Les plonger 5 minutes dans de l'eau bouillante salée pour précuire légèrement, puis égoutter et sécher.",
+      "Dans un saladier, mélanger l'huile, le paprika, l'ail en poudre, les herbes et le sel.",
+      "Enrober les pommes de terre de ce mélange.",
+      "Préchauffer l'air fryer à 200°C. Cuire 20 minutes en secouant le panier à mi-cuisson.",
+      "Servir en accompagnement ou avec une sauce mayo-ail maison."
+    ]
+  },
+  {
+    "id": "35",
+    "titre": "Soupe à l'Oignon Gratinée",
+    "temps_preparation_minutes": 50,
+    "portions_de_base": 4,
+    "ingredients": [
+      {
+        "nom": "Oignons",
+        "quantite": 5,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Bouillon de bœuf",
+        "quantite": 1000,
+        "unite": "ml",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Pain de campagne tranché",
+        "quantite": 4,
+        "unite": "tranche",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Gruyère râpé",
+        "quantite": 150,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Beurre",
+        "quantite": 40,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Farine",
+        "quantite": 1,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sucre",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Émincer les oignons finement. Faire fondre le beurre dans une grande casserole.",
+      "Ajouter les oignons avec une pincée de sucre et cuire 30 minutes à feu moyen-doux en remuant régulièrement jusqu'à caramélisation.",
+      "Saupoudrer de farine, mélanger et cuire 1 minute.",
+      "Verser le bouillon chaud, saler et laisser mijoter 10 minutes.",
+      "Préchauffer le gril du four. Répartir la soupe dans des bols allant au four.",
+      "Poser une tranche de pain sur chaque bol et couvrir généreusement de gruyère.",
+      "Gratiner 3 à 5 minutes sous le gril jusqu'à ce que le fromage soit doré et bouillonnant."
+    ]
+  },
+  {
+    "id": "36",
+    "titre": "Quiche Lorraine Simplifiée",
+    "temps_preparation_minutes": 50,
+    "portions_de_base": 6,
+    "ingredients": [
+      {
+        "nom": "Pâte brisée (rouleau)",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Lardons fumés",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Œufs entiers",
+        "quantite": 3,
+        "unite": "pièce",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Crème liquide entière",
+        "quantite": 250,
+        "unite": "ml",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Gruyère râpé",
+        "quantite": 100,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Noix de muscade",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Poivre",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Préchauffer le four à 180°C. Foncer un moule à tarte avec la pâte brisée et piquer le fond à la fourchette.",
+      "Faire revenir les lardons à sec dans une poêle jusqu'à légère coloration. Égoutter.",
+      "Battre les œufs avec la crème, le sel, le poivre et la muscade.",
+      "Répartir les lardons sur le fond de tarte, verser l'appareil œufs-crème par-dessus.",
+      "Couvrir de gruyère râpé.",
+      "Enfourner 30 à 35 minutes jusqu'à ce que la quiche soit bien dorée et que l'appareil soit pris.",
+      "Laisser tiédir 5 minutes avant de couper. Servir chaud ou tiède avec une salade."
+    ]
+  },
+  {
+    "id": "37",
+    "titre": "Gratin de Pâtes au Jambon",
+    "temps_preparation_minutes": 35,
+    "portions_de_base": 3,
+    "ingredients": [
+      {
+        "nom": "Pâtes (macaroni ou penne)",
+        "quantite": 250,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Jambon tranché",
+        "quantite": 150,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Lait entier",
+        "quantite": 300,
+        "unite": "ml",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Gruyère râpé",
+        "quantite": 150,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Beurre",
+        "quantite": 30,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Farine",
+        "quantite": 30,
+        "unite": "g",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Noix de muscade",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Cuire les pâtes al dente dans une grande casserole d'eau bouillante salée. Égoutter.",
+      "Préchauffer le four à 200°C.",
+      "Préparer la béchamel : faire fondre le beurre, ajouter la farine et mélanger 1 minute. Verser le lait chaud progressivement en remuant jusqu'à épaississement. Saler et muscader.",
+      "Couper le jambon en dés.",
+      "Mélanger les pâtes avec le jambon et les 2/3 de la béchamel. Verser dans un plat à gratin.",
+      "Napper avec le reste de béchamel et couvrir de gruyère râpé.",
+      "Enfourner 15 à 20 minutes jusqu'à gratinage doré."
+    ]
+  },
+  {
+    "id": "40",
+    "titre": "Vichyssoise (Soupe froide poireaux pommes de terre)",
+    "temps_preparation_minutes": 35,
+    "portions_de_base": 4,
+    "ingredients": [
+      {
+        "nom": "Poireaux",
+        "quantite": 3,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Pommes de terre",
+        "quantite": 400,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Bouillon de légumes",
+        "quantite": 800,
+        "unite": "ml",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Crème liquide entière",
+        "quantite": 150,
+        "unite": "ml",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Beurre",
+        "quantite": 30,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Ciboulette",
+        "quantite": 10,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Poivre",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Nettoyer et émincer les blancs et verts clairs des poireaux. Éplucher et couper les pommes de terre en dés.",
+      "Faire fondre le beurre dans une casserole et faire revenir les poireaux 5 minutes à feu doux.",
+      "Ajouter les pommes de terre et le bouillon. Porter à ébullition puis laisser cuire 20 minutes.",
+      "Mixer finement jusqu'à obtenir une soupe très lisse.",
+      "Incorporer la crème, assaisonner et laisser refroidir au réfrigérateur au moins 1 heure.",
+      "Servir froid dans des bols avec de la ciboulette ciselée."
+    ]
+  },
+  {
+    "id": "41",
+    "titre": "Pilons de Poulet Marinés Air Fryer",
+    "temps_preparation_minutes": 35,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Pilons de poulet",
+        "quantite": 4,
+        "unite": "pièce",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Paprika fumé",
+        "quantite": 2,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Ail en poudre",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Miel",
+        "quantite": 1,
+        "unite": "c.à.s",
+        "rayon": "Épicerie Sucrée"
+      },
+      {
+        "nom": "Sauce soja",
+        "quantite": 2,
+        "unite": "c.à.s",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Jus de citron",
+        "quantite": 1,
+        "unite": "c.à.s",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Huile",
+        "quantite": 1,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Mélanger le paprika, l'ail en poudre, le miel, la sauce soja, le jus de citron, l'huile et le sel.",
+      "Faire mariner les pilons dans ce mélange pendant au moins 20 minutes (idéalement 1 heure).",
+      "Préchauffer l'air fryer à 200°C.",
+      "Placer les pilons dans le panier sans les superposer.",
+      "Cuire 22 à 25 minutes en retournant à mi-cuisson, jusqu'à ce que la peau soit croustillante et le jus soit clair.",
+      "Servir avec les pommes de terre rôties Air Fryer (recette n°23) ou du riz blanc."
+    ]
+  },
+  {
+    "id": "42",
+    "titre": "Riz Sauté aux Légumes et Œuf (Style Cantonnais)",
+    "temps_preparation_minutes": 20,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz cuit (de la veille)",
+        "quantite": 400,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Œufs entiers",
+        "quantite": 2,
+        "unite": "pièce",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Petits pois surgelés",
+        "quantite": 100,
+        "unite": "g",
+        "rayon": "Surgelés"
+      },
+      {
+        "nom": "Carotte",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Sauce soja",
+        "quantite": 3,
+        "unite": "c.à.s",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile de sésame",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile",
+        "quantite": 2,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Couper la carotte en petits dés et émincer l'oignon.",
+      "Chauffer l'huile à feu vif dans une poêle. Faire revenir l'oignon et la carotte 3 minutes.",
+      "Ajouter les petits pois et cuire 2 minutes.",
+      "Pousser les légumes sur les côtés, casser les œufs et les brouiller au centre.",
+      "Ajouter le riz froid et mélanger tout énergiquement à feu vif pendant 3 à 4 minutes.",
+      "Assaisonner avec la sauce soja et l'huile de sésame. Mélanger et servir chaud."
+    ]
+  },
+  {
+    "id": "43",
+    "titre": "Pâtes à l'Ail, Huile et Anchois (Aglio e Olio)",
+    "temps_preparation_minutes": 15,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Spaghetti",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Gousses d'ail",
+        "quantite": 5,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Filets d'anchois en boîte",
+        "quantite": 4,
+        "unite": "pièce",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Piment rouge séché",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Persil frais",
+        "quantite": 15,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": 6,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Cuire les spaghetti dans l'eau bouillante salée. Réserver une louche d'eau de cuisson.",
+      "Émincer finement l'ail. Chauffer l'huile d'olive à feu moyen-doux dans une grande poêle.",
+      "Ajouter l'ail et les anchois. Mélanger jusqu'à ce que les anchois se dissolvent (environ 2 minutes). Ne pas laisser l'ail brûler.",
+      "Ajouter le piment séché.",
+      "Égoutter les pâtes et les ajouter dans la poêle avec l'eau de cuisson.",
+      "Sauter à feu vif 1 minute. Parsemer de persil ciselé et servir immédiatement."
+    ]
+  },
+  {
+    "id": "44",
+    "titre": "Lasagnes Bolognaises au Four",
+    "temps_preparation_minutes": 75,
+    "portions_de_base": 4,
+    "ingredients": [
+      {
+        "nom": "Feuilles de lasagnes sèches",
+        "quantite": 250,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Bœuf haché",
+        "quantite": 400,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Tomates concassées en boîte",
+        "quantite": 400,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Lait entier",
+        "quantite": 500,
+        "unite": "ml",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Beurre",
+        "quantite": 40,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Farine",
+        "quantite": 40,
+        "unite": "g",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Parmesan râpé",
+        "quantite": 100,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Concentré de tomate",
+        "quantite": 2,
+        "unite": "c.à.s",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": 1,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Préparer la bolognaise : faire revenir l'oignon dans l'huile, ajouter la viande, dorer, puis ajouter les tomates et le concentré. Mijoter 20 minutes.",
+      "Préparer la béchamel : faire un roux avec le beurre et la farine, ajouter le lait chaud progressivement en remuant. Saler.",
+      "Préchauffer le four à 180°C.",
+      "Dans un plat à gratin, alterner couches de béchamel, lasagnes sèches, bolognaise, béchamel.",
+      "Terminer par une couche de béchamel et couvrir de parmesan râpé.",
+      "Couvrir de papier aluminium et enfourner 30 minutes, puis retirer le papier et gratiner 15 minutes."
+    ]
+  },
+  {
+    "id": "45",
+    "titre": "Œufs Cocotte à la Crème",
+    "temps_preparation_minutes": 20,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Œufs entiers",
+        "quantite": 4,
+        "unite": "pièce",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Crème liquide entière",
+        "quantite": 4,
+        "unite": "c.à.s",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Lardons fumés",
+        "quantite": 80,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Gruyère râpé",
+        "quantite": 40,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Ciboulette",
+        "quantite": 5,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Beurre",
+        "quantite": 10,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Poivre",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Préchauffer le four à 180°C. Beurrer 4 ramequins individuels.",
+      "Faire revenir les lardons à sec, les répartir dans les ramequins.",
+      "Verser une cuillère à soupe de crème dans chaque ramequin.",
+      "Casser délicatement un œuf dans chaque ramequin. Assaisonner de sel et poivre.",
+      "Ajouter une autre cuillère de crème et un peu de gruyère râpé.",
+      "Placer les ramequins dans un plat rempli d'eau chaude (bain-marie) et enfourner 12 à 15 minutes selon la cuisson désirée.",
+      "Servir immédiatement avec des mouillettes de pain grillé et de la ciboulette ciselée."
+    ]
+  },
+  {
+    "id": "46",
+    "titre": "Pâtes Saumon Crème Citronnée",
+    "temps_preparation_minutes": 20,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Penne ou tagliatelles",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Pavé de saumon",
+        "quantite": 250,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Crème liquide entière",
+        "quantite": 150,
+        "unite": "ml",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Citron",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Gousses d'ail",
+        "quantite": 2,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Ciboulette",
+        "quantite": 10,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Beurre",
+        "quantite": 20,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Cuire les pâtes dans une grande casserole d'eau bouillante salée.",
+      "Retirer la peau du saumon et le couper en dés.",
+      "Faire fondre le beurre dans une poêle, ajouter l'ail haché et le saumon. Cuire 3 minutes.",
+      "Émietter légèrement le saumon à la spatule, verser la crème et le zeste de citron.",
+      "Laisser réduire 2 minutes. Ajouter le jus d'un demi-citron et assaisonner.",
+      "Égoutter les pâtes en conservant un peu d'eau de cuisson. Mélanger dans la poêle.",
+      "Servir parsemé de ciboulette ciselée."
+    ]
+  },
+  {
+    "id": "47",
+    "titre": "Potatoes Épicées Air Fryer",
+    "temps_preparation_minutes": 30,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Pommes de terre à chair ferme",
+        "quantite": 700,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Paprika fumé",
+        "quantite": 1.5,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Cumin en poudre",
+        "quantite": 0.5,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Ail en poudre",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Piment de Cayenne",
+        "quantite": 0.5,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile",
+        "quantite": 2,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Couper les pommes de terre en quartiers allongés (style potatoes), avec la peau.",
+      "Faire tremper 10 minutes dans de l'eau froide pour enlever l'amidon, puis sécher soigneusement.",
+      "Mélanger toutes les épices dans un grand bol avec l'huile et le sel.",
+      "Enrober les pommes de terre du mélange d'épices.",
+      "Cuire à l'air fryer à 200°C pendant 22 minutes en secouant le panier toutes les 8 minutes.",
+      "Servir avec une sauce mayo-ketchup ou une sauce yaourt-citron."
+    ]
+  },
+  {
+    "id": "48",
+    "titre": "Riz au Lait Crémeux (Cuiseur à Riz)",
+    "temps_preparation_minutes": 35,
+    "portions_de_base": 4,
+    "ingredients": [
+      {
+        "nom": "Riz rond à dessert",
+        "quantite": 150,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Lait entier",
+        "quantite": 800,
+        "unite": "ml",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Sucre",
+        "quantite": 80,
+        "unite": "g",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Extrait de vanille",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Sucrée"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Cannelle en poudre",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Épicerie Sucrée"
+      }
+    ],
+    "etapes": [
+      "Rincer le riz à l'eau froide.",
+      "Mettre le riz, le lait, le sucre, la vanille et la pincée de sel dans le cuiseur à riz.",
+      "Lancer le mode 'porridge' ou 'cuisson lente' si disponible, sinon le mode standard.",
+      "Si le cuiseur à riz s'arrête avant que le mélange soit crémeux, relancer un cycle.",
+      "Mélanger régulièrement si possible pendant la cuisson pour éviter que ça attache.",
+      "Servir tiède ou froid avec une pincée de cannelle. La texture épaissit en refroidissant."
+    ]
+  },
+  {
+    "id": "49",
+    "titre": "Curry de Lentilles Corail et Riz (Dahl)",
+    "temps_preparation_minutes": 30,
+    "portions_de_base": 3,
+    "ingredients": [
+      {
+        "nom": "Riz basmati",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Lentilles corail",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Lait de coco",
+        "quantite": 400,
+        "unite": "ml",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Tomates concassées en boîte",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Gousses d'ail",
+        "quantite": 3,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Curry en poudre",
+        "quantite": 2,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Curcuma",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile",
+        "quantite": 2,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Lancer la cuisson du riz au cuiseur à riz.",
+      "Émincer l'oignon et l'ail. Faire revenir dans l'huile 3 minutes.",
+      "Ajouter le curry et le curcuma, mélanger 1 minute pour torréfier les épices.",
+      "Rincer les lentilles corail et les ajouter dans la casserole avec les tomates et le lait de coco.",
+      "Verser 200 ml d'eau et laisser cuire 20 minutes à feu moyen en remuant régulièrement. Les lentilles doivent se défaire complètement.",
+      "Saler, goûter et ajuster les épices. Servir sur le riz basmati."
+    ]
+  },
+  {
+    "id": "50",
+    "titre": "Wrap Poulet Avocat",
+    "temps_preparation_minutes": 15,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Tortillas de blé",
+        "quantite": 4,
+        "unite": "pièce",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Blanc de poulet cuit (rôti ou grillé)",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Avocat",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Tomate",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Salade verte",
+        "quantite": 40,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Fromage râpé",
+        "quantite": 60,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Mayonnaise ou sauce yaourt",
+        "quantite": 2,
+        "unite": "c.à.s",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Jus de citron",
+        "quantite": 1,
+        "unite": "c.à.s",
+        "rayon": "Fruits & Légumes"
+      }
+    ],
+    "etapes": [
+      "Effilocher ou trancher finement le poulet cuit.",
+      "Écraser l'avocat à la fourchette avec le jus de citron, du sel et du poivre.",
+      "Couper la tomate en dés.",
+      "Chauffer légèrement les tortillas à la poêle sèche 30 secondes de chaque côté.",
+      "Tartiner chaque tortilla de guacamole, puis disposer le poulet, la tomate, la salade et le fromage.",
+      "Rouler fermement les wraps en rabattant les côtés vers l'intérieur. Couper en biais et servir."
+    ]
+  },
+  {
+    "id": "51",
+    "titre": "Soupe de Pâtes à l'Italienne (Pasta e Fagioli)",
+    "temps_preparation_minutes": 30,
+    "portions_de_base": 3,
+    "ingredients": [
+      {
+        "nom": "Petites pâtes (ditalini ou coquillettes)",
+        "quantite": 120,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Haricots blancs en boîte",
+        "quantite": 400,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Tomates concassées en boîte",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Gousses d'ail",
+        "quantite": 3,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Bouillon de légumes",
+        "quantite": 800,
+        "unite": "ml",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Romarin séché",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Parmesan râpé",
+        "quantite": 40,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": 2,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Émincer l'oignon et l'ail. Faire revenir dans l'huile d'olive 3 minutes dans une grande casserole.",
+      "Ajouter les tomates concassées et le romarin. Cuire 5 minutes.",
+      "Égoutter et rincer les haricots blancs. En écraser la moitié à la fourchette.",
+      "Ajouter tous les haricots (entiers et écrasés) dans la casserole.",
+      "Verser le bouillon et porter à ébullition. Ajouter les pâtes et cuire selon le temps indiqué.",
+      "Ajuster la consistance avec un peu d'eau si nécessaire. Saler et servir avec du parmesan et un filet d'huile d'olive."
+    ]
+  },
+  {
+    "id": "52",
+    "titre": "Tortilla Espagnole (Omelette aux Pommes de Terre)",
+    "temps_preparation_minutes": 35,
+    "portions_de_base": 4,
+    "ingredients": [
+      {
+        "nom": "Pommes de terre",
+        "quantite": 500,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Œufs entiers",
+        "quantite": 5,
+        "unite": "pièce",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": 6,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Éplucher et couper les pommes de terre en fines rondelles. Émincer l'oignon.",
+      "Chauffer l'huile dans une poêle anti-adhésive et faire confire les pommes de terre et l'oignon à feu doux 15 minutes, en mélangeant. Saler.",
+      "Battre les œufs dans un grand bol. Égoutter les pommes de terre (garder l'huile) et les mélanger aux œufs.",
+      "Dans la poêle avec un peu d'huile récupérée, verser le mélange à feu moyen.",
+      "Cuire 4 minutes jusqu'à ce que les bords soient pris, puis retourner à l'aide d'une assiette.",
+      "Remettre dans la poêle et cuire encore 3 minutes. La tortilla doit être baveuse à cœur.",
+      "Laisser tiédir et servir à température ambiante, découpée en parts."
+    ]
+  },
+  {
+    "id": "54",
+    "titre": "Gratin de Pommes de Terre au Fromage",
+    "temps_preparation_minutes": 55,
+    "portions_de_base": 4,
+    "ingredients": [
+      {
+        "nom": "Pommes de terre",
+        "quantite": 900,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Lardons fumés",
+        "quantite": 150,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Reblochon ou fromage à raclette",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Crème liquide entière",
+        "quantite": 200,
+        "unite": "ml",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Gousses d'ail",
+        "quantite": 2,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Beurre",
+        "quantite": 15,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Cuire les pommes de terre entières avec leur peau 20 minutes à l'eau bouillante. Les éplucher tièdes et trancher.",
+      "Faire revenir les lardons et l'oignon émincé dans une noix de beurre.",
+      "Préchauffer le four à 190°C. Frotter un plat à gratin avec l'ail.",
+      "Disposer les rondelles de pommes de terre dans le plat, répartir les lardons et l'oignon par-dessus.",
+      "Verser la crème, saler et couvrir avec le fromage coupé en tranches.",
+      "Enfourner 25 minutes jusqu'à ce que le fromage soit fondu et doré."
+    ]
+  },
+  {
+    "id": "55",
+    "titre": "Soupe de Légumes Maison",
+    "temps_preparation_minutes": 35,
+    "portions_de_base": 4,
+    "ingredients": [
+      {
+        "nom": "Pommes de terre",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Carottes",
+        "quantite": 3,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Poireaux",
+        "quantite": 2,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Bouillon de légumes",
+        "quantite": 1000,
+        "unite": "ml",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Crème fraîche",
+        "quantite": 2,
+        "unite": "c.à.s",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Herbes de Provence",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": 1,
+        "unite": "c.à.s",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Éplucher et couper tous les légumes en dés grossiers.",
+      "Faire revenir l'oignon dans l'huile d'olive 2 minutes dans une grande casserole.",
+      "Ajouter tous les légumes, les herbes et le bouillon.",
+      "Porter à ébullition et cuire à feu moyen 25 minutes jusqu'à ce que les légumes soient fondants.",
+      "Mixer selon la consistance désirée (lisse ou avec des morceaux).",
+      "Ajuster l'assaisonnement et servir avec une cuillerée de crème fraîche et du pain."
+    ]
+  },
+  {
+    "id": "56",
+    "titre": "Riz Pilaf au Four",
+    "temps_preparation_minutes": 35,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz long basmati",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Bouillon de poulet",
+        "quantite": 400,
+        "unite": "ml",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Gousses d'ail",
+        "quantite": 2,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Beurre",
+        "quantite": 30,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Laurier",
+        "quantite": 1,
+        "unite": "feuille",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Préchauffer le four à 180°C.",
+      "Dans une casserole allant au four (ou un plat), faire fondre le beurre et faire revenir l'oignon émincé et l'ail 3 minutes.",
+      "Ajouter le riz cru et le nacrer 2 minutes en remuant jusqu'à ce qu'il soit translucide.",
+      "Verser le bouillon chaud, ajouter le laurier et saler légèrement.",
+      "Porter à ébullition sur le feu, puis couvrir et enfourner 18 minutes.",
+      "Laisser reposer 5 minutes hors du four avant d'ôter le couvercle. Égrener à la fourchette et servir."
+    ]
+  },
+  {
+    "id": "57",
+    "titre": "Nuggets de Poulet Maison Air Fryer",
+    "temps_preparation_minutes": 25,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Blanc de poulet",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Chapelure panko",
+        "quantite": 100,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Farine",
+        "quantite": 50,
+        "unite": "g",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Œuf entier",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Paprika",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Ail en poudre",
+        "quantite": 0.5,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile en spray",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Couper le poulet en petits morceaux de 2 à 3 cm.",
+      "Préparer trois assiettes : une avec la farine salée, une avec l'œuf battu, une avec le panko mélangé au paprika et à l'ail en poudre.",
+      "Paner chaque morceau : farine → œuf → panko. Bien presser pour que la panure adhère.",
+      "Préchauffer l'air fryer à 200°C. Vaporiser légèrement les nuggets d'huile.",
+      "Cuire 10 à 12 minutes en retournant à mi-cuisson jusqu'à obtenir une couleur dorée et croustillante.",
+      "Servir immédiatement avec du ketchup, de la mayo ou une sauce au choix."
+    ]
+  },
+  {
+    "id": "58",
+    "titre": "Soupe Ramen Simplifié",
+    "temps_preparation_minutes": 25,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Nouilles ramen ou spaghetti",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Bouillon de poulet",
+        "quantite": 700,
+        "unite": "ml",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Œufs entiers",
+        "quantite": 2,
+        "unite": "pièce",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Blanc de poulet cuit",
+        "quantite": 150,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Sauce soja",
+        "quantite": 3,
+        "unite": "c.à.s",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Mirin",
+        "quantite": 1,
+        "unite": "c.à.s",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Gousses d'ail",
+        "quantite": 2,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Gingembre frais ou en poudre",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Oignons verts (ciboule)",
+        "quantite": 2,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Huile de sésame",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      }
+    ],
+    "etapes": [
+      "Porter le bouillon à ébullition avec la sauce soja, le mirin, l'ail et le gingembre. Laisser infuser 10 minutes.",
+      "Cuire les œufs dans l'eau bouillante 7 minutes pour un jaune coulant, puis les refroidir et les écaler.",
+      "Cuire les nouilles selon les indications. Égoutter et répartir dans deux grands bols.",
+      "Verser le bouillon chaud filtré sur les nouilles.",
+      "Garnir de poulet effiloché, d'un demi-œuf coupé, d'oignons verts émincés et d'un filet d'huile de sésame."
+    ]
+  },
+  {
+    "id": "60",
+    "titre": "Donburi Saumon Avocat (Poke Bowl Japonais)",
+    "temps_preparation_minutes": 20,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz japonais à sushi",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Pavé de saumon très frais",
+        "quantite": 250,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Avocat",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Concombre",
+        "quantite": 0.5,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Sauce soja",
+        "quantite": 3,
+        "unite": "c.à.s",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile de sésame",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Graines de sésame",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Vinaigre de riz",
+        "quantite": 2,
+        "unite": "c.à.s",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Sucre",
+        "quantite": 1,
+        "unite": "c.à.c",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 0.5,
+        "unite": "c.à.c",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Cuire le riz au cuiseur à riz. Mélanger le vinaigre, le sucre et le sel, puis incorporer au riz chaud et laisser refroidir.",
+      "Couper le saumon en dés de 2 cm et le faire mariner dans la sauce soja et l'huile de sésame 10 minutes.",
+      "Couper l'avocat en tranches et le concombre en demi-lunes.",
+      "Répartir le riz assaisonné dans deux grands bols.",
+      "Disposer harmonieusement le saumon mariné, l'avocat et le concombre sur le riz.",
+      "Arroser du reste de marinade soja, parsemer de graines de sésame et servir immédiatement."
+    ]
+  },
+  {
+    "id": "61",
+    "titre": "Spaghetti Carbonara traditionnelles",
+    "temps_preparation_minutes": 15,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Spaghetti",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Pancetta ou Guanciale",
+        "quantite": 100,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Œufs",
+        "quantite": 2,
+        "unite": "pièces",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Pecorino ou Parmesan",
+        "quantite": 50,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Poivre noir",
+        "quantite": 2,
+        "unite": "pincées",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Faites cuire les spaghetti dans une grande casserole d'eau salée.",
+      "Faites revenir la pancetta dans une poêle sans matière grasse jusqu'à ce qu'elle soit croustillante.",
+      "Dans un bol, battez les œufs avec le fromage râpé et beaucoup de poivre noir.",
+      "Égouttez les pâtes (gardez un peu d'eau de cuisson), mélangez-les avec la pancetta hors du feu, puis ajoutez le mélange aux œufs en remuant vite pour créer une crème."
+    ]
+  },
+  {
+    "id": "62",
+    "titre": "Pâtes Cacio e Pepe",
+    "temps_preparation_minutes": 15,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Pâtes longues (Bucatini ou Spaghetti)",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Pecorino Romano",
+        "quantite": 100,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Poivre noir en grains",
+        "quantite": 1,
+        "unite": "cuillère à café",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Faites cuire les pâtes dans une eau très peu salée (le fromage l'est déjà beaucoup).",
+      "Concassez les grains de poivre et faites-les torréfier à sec dans une grande poêle.",
+      "Ajoutez une louche d'eau de cuisson des pâtes dans la poêle avec le poivre.",
+      "Égouttez les pâtes, mettez-les dans la poêle, ajoutez le Pecorino finement râpé et mélangez vigoureusement en ajoutant de l'eau de cuisson jusqu'à obtenir une sauce crémeuse."
+    ]
+  },
+  {
+    "id": "63",
+    "titre": "Pâtes au Pesto vert",
+    "temps_preparation_minutes": 10,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Pâtes (Trofie ou Penne)",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Pesto au basilic",
+        "quantite": 3,
+        "unite": "cuillères à soupe",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Parmesan râpé",
+        "quantite": 30,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Pignons de pin",
+        "quantite": 1,
+        "unite": "cuillère à soupe",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Cuisez les pâtes dans un grand volume d'eau bouillante salée.",
+      "Faites dorer les pignons de pin à sec dans une poêle pendant 2 minutes.",
+      "Égouttez les pâtes en conservant un fond d'eau de cuisson.",
+      "Mélangez les pâtes avec le pesto hors du feu, ajoutez un peu d'eau de cuisson si nécessaire, et saupoudrez de parmesan et de pignons."
+    ]
+  },
+  {
+    "id": "64",
+    "titre": "Spaghetti à la Bolognaise",
+    "temps_preparation_minutes": 45,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Spaghetti",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Viande de bœuf hachée",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Carotte",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Coulis de tomate",
+        "quantite": 250,
+        "unite": "ml",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": 1,
+        "unite": "cuillère à soupe",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Hachez finement l'oignon et la carotte, puis faites-les revenir dans l'huile d'olive.",
+      "Ajoutez la viande hachée et laissez-la colorer.",
+      "Versez le coulis de tomate, salez, couvrez et laissez mijoter à feu doux pendant 30 minutes.",
+      "Faites cuire les pâtes, égouttez-les et servez-les nappées de sauce bolognaise."
+    ]
+  },
+  {
+    "id": "65",
+    "titre": "Pâtes all'Arrabbiata",
+    "temps_preparation_minutes": 20,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Penne",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Tomates concassées en boîte",
+        "quantite": 400,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Gousses d'ail",
+        "quantite": 2,
+        "unite": "pièces",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Piment rouge séché",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": 2,
+        "unite": "cuillères à soupe",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Persil frais",
+        "quantite": 1,
+        "unite": "poignée",
+        "rayon": "Fruits & Légumes"
+      }
+    ],
+    "etapes": [
+      "Hachez l'ail et faites-le dorer dans l'huile d'olive avec le piment émietté.",
+      "Ajoutez les tomates concassées, salez et laissez mijoter 15 minutes.",
+      "Cuisez les penne al dente dans l'eau bouillante salée.",
+      "Égouttez les pâtes, mélangez-les à la sauce piquante et parsemez de persil haché avant de servir."
+    ]
+  },
+  {
+    "id": "66",
+    "titre": "Gratin de Macaronis classique",
+    "temps_preparation_minutes": 30,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Macaronis",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Beurre",
+        "quantite": 30,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Farine",
+        "quantite": 30,
+        "unite": "g",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Lait",
+        "quantite": 40,
+        "unite": "cl",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Gruyère râpé",
+        "quantite": 100,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Noix de muscade",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Faites cuire les macaronis dans l'eau bouillante salée, puis égouttez-les.",
+      "Préparez une béchamel : faites fondre le beurre, ajoutez la farine, puis versez le lait progressivement en fouettant jusqu'à épaississement.",
+      "Assaisonnez la béchamel de sel, poivre et muscade, puis mélangez-la avec la moitié du fromage et les pâtes.",
+      "Versez dans un plat à gratin, parsemez du reste de fromage et enfournez 15 minutes à 200°C."
+    ]
+  },
+  {
+    "id": "68",
+    "titre": "Gratin Dauphinois traditionnel",
+    "temps_preparation_minutes": 60,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Pommes de terre",
+        "quantite": 600,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Lait entier",
+        "quantite": 30,
+        "unite": "cl",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Crème liquide entière",
+        "quantite": 20,
+        "unite": "cl",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Gousse d'ail",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Beurre",
+        "quantite": 10,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Épluchez les pommes de terre et coupez-les en rondelles fines sans les rincer pour conserver l'amidon.",
+      "Frottez un plat à gratin avec la gousse d'ail coupée en deux, puis beurrez-le.",
+      "Disposez les rondelles de pommes de terre en couches dans le plat.",
+      "Mélangez le lait et la crème, salez, poivrez, et versez sur les pommes de terre. Enfournez 45 à 50 minutes à 180°C."
+    ]
+  },
+  {
+    "id": "69",
+    "titre": "Hachis Parmentier classique",
+    "temps_preparation_minutes": 45,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Pommes de terre",
+        "quantite": 500,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Viande de bœuf hachée",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Lait",
+        "quantite": 10,
+        "unite": "cl",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Beurre",
+        "quantite": 30,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Fromage râpé",
+        "quantite": 50,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": 1,
+        "unite": "cuillère à soupe",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Préparez une purée en cuisant les pommes de terre puis en les écrasant avec le lait et le beurre.",
+      "Émincez l'oignon et faites-le revenir à la poêle avec l'huile, ajoutez la viande hachée et cuisez 5 minutes.",
+      "Étalez la viande au fond d'un plat à gratin et recouvrez avec la purée de pommes de terre.",
+      "Parsemez de fromage râpé et faites gratiner au four pendant 15 minutes à 200°C."
+    ]
+  },
+  {
+    "id": "70",
+    "titre": "Pommes de terre sautées à l'ail et au persil",
+    "temps_preparation_minutes": 25,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Pommes de terre à chair ferme",
+        "quantite": 500,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Huile végétale",
+        "quantite": 2,
+        "unite": "cuillères à soupe",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Beurre",
+        "quantite": 20,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Gousses d'ail",
+        "quantite": 2,
+        "unite": "pièces",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Persil frais",
+        "quantite": 1,
+        "unite": "poignée",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Fleur de sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Épluchez les pommes de terre, coupez-les en cubes réguliers et rincez-les puis séchez-les bien.",
+      "Chauffez l'huile dans une grande sauteuse et faites dorer les pommes de terre à feu vif pendant 5 minutes en remuant.",
+      "Baissez le feu, ajoutez le beurre, couvrez et laissez cuire 15 minutes en remuant régulièrement.",
+      "En fin de cuisson, ajoutez l'ail haché et le persil ciselé, poursuivez la cuisson 2 minutes et parsemez de fleur de sel."
+    ]
+  },
+  {
+    "id": "71",
+    "titre": "Tartiflette simplifiée",
+    "temps_preparation_minutes": 40,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Pommes de terre",
+        "quantite": 500,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Lardons fumés",
+        "quantite": 100,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Reblochon",
+        "quantite": 250,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Crème fraîche épaisse",
+        "quantite": 2,
+        "unite": "cuillères à soupe",
+        "rayon": "Frais"
+      }
+    ],
+    "etapes": [
+      "Faites cuire les pommes de terre à l'eau (avec leur peau) pendant 20 minutes, puis épluchez-les et coupez-les en rondelles.",
+      "Émincez l'oignon et faites-le dorer à la poêle avec les lardons sans ajouter de matière grasse.",
+      "Dans un plat à gratin, alternez une couche de pommes de terre, le mélange oignons-lardons, et la crème.",
+      "Grattez la croûte du Reblochon, coupez-le en deux dans l'épaisseur, posez-le sur le dessus (croûte vers le haut) et enfournez 20 minutes à 200°C."
+    ]
+  },
+  {
+    "id": "72",
+    "titre": "Riz blanc parfait à la japonaise (Gohan)",
+    "temps_preparation_minutes": 25,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz japonais (à grains ronds)",
+        "quantite": 150,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Eau",
+        "quantite": 200,
+        "unite": "ml",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Rincez le riz à l'eau froide plusieurs fois jusqu'à ce que l'eau devienne claire, puis égouttez-le.",
+      "Placez le riz et la quantité d'eau exacte dans une casserole à fond épais et laissez tremper 15 minutes.",
+      "Portez à ébullition, puis couvrez hermétiquement, baissez le feu au minimum et laissez cuire exactement 12 minutes.",
+      "Retirez du feu et laissez reposer à couvert pendant 10 minutes avant de mélanger délicatement."
+    ]
+  },
+  {
+    "id": "73",
+    "titre": "Oyakodon (Bol de riz poulet et œuf)",
+    "temps_preparation_minutes": 20,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz cuit japonais",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Blanc de poulet",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Œufs",
+        "quantite": 3,
+        "unite": "pièces",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Sauce soja",
+        "quantite": 3,
+        "unite": "cuillères à soupe",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Bouillon Dashi (ou volaille)",
+        "quantite": 10,
+        "unite": "cl",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Sucre",
+        "quantite": 1,
+        "unite": "cuillère à café",
+        "rayon": "Épicerie Sucrée"
+      }
+    ],
+    "etapes": [
+      "Émincez l'oignon et coupez le poulet en petites bouchées.",
+      "Dans une poêle, portez à frémissement le bouillon, la sauce soja et le sucre, puis ajoutez l'oignon et le poulet.",
+      "Laissez cuire environ 5 à 7 minutes jusqu'à ce que le poulet soit cuit.",
+      "Battez très légèrement les œufs, versez-les sur le poulet frémissant, couvrez et éteignez le feu pour que l'œuf cuise à la vapeur. Servez sur le riz chaud."
+    ]
+  },
+  {
+    "id": "74",
+    "titre": "Curry Japonais (Kare Raisu) végétarien",
+    "temps_preparation_minutes": 35,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz cuit",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Pommes de terre",
+        "quantite": 2,
+        "unite": "pièces",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Carottes",
+        "quantite": 2,
+        "unite": "pièces",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Cubes de roux de curry japonais",
+        "quantite": 2,
+        "unite": "pièces",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile",
+        "quantite": 1,
+        "unite": "cuillère à soupe",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Coupez les pommes de terre, les carottes et l'oignon en morceaux moyens.",
+      "Faites revenir l'oignon dans l'huile dans une casserole, puis ajoutez les pommes de terre et les carottes.",
+      "Couvrez d'eau à hauteur, portez à ébullition et laissez mijoter 15 minutes jusqu'à tendreté des légumes.",
+      "Hors du feu, ajoutez les cubes de curry, mélangez jusqu'à dissolution, puis laissez épaissir 5 minutes à feu doux. Servez avec le riz."
+    ]
+  },
+  {
+    "id": "75",
+    "titre": "Riz sauté aux légumes (façon cantonais)",
+    "temps_preparation_minutes": 15,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz cuit froid (de la veille)",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Œufs",
+        "quantite": 2,
+        "unite": "pièces",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Petits pois",
+        "quantite": 100,
+        "unite": "g",
+        "rayon": "Surgelés"
+      },
+      {
+        "nom": "Dés de jambon",
+        "quantite": 75,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Oignon nouveau (cébette)",
+        "quantite": 2,
+        "unite": "pièces",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Sauce soja",
+        "quantite": 2,
+        "unite": "cuillères à soupe",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile",
+        "quantite": 2,
+        "unite": "cuillères à soupe",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Battez les œufs en omelette et faites-les cuire dans un wok chaud avec un peu d'huile en les brouillant, puis réservez-les.",
+      "Dans le même wok, ajoutez un peu d'huile et faites revenir les petits pois, le jambon et la cébette émincée.",
+      "Ajoutez le riz froid en l'égrenant bien avec une spatule, et faites sauter le tout à feu vif pendant 3 minutes.",
+      "Incorporez les œufs brouillés et la sauce soja, mélangez bien pendant 1 minute et servez chaud."
+    ]
+  },
+  {
+    "id": "76",
+    "titre": "Yakisoba (Nouilles sautées japonaises)",
+    "temps_preparation_minutes": 20,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Nouilles Yakisoba (ou nouilles aux œufs)",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Émincé de porc",
+        "quantite": 150,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Chou blanc",
+        "quantite": 100,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Carotte",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Sauce Yakisoba (ou sauce Tonkatsu)",
+        "quantite": 4,
+        "unite": "cuillères à soupe",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile",
+        "quantite": 1,
+        "unite": "cuillère à soupe",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Coupez le porc en fines lanières, émincez finement le chou et taillez la carotte en julienne.",
+      "Faites chauffer l'huile dans une grande poêle ou un wok, et faites dorer le porc.",
+      "Ajoutez les légumes et faites-les sauter pendant 3 à 4 minutes jusqu'à ce qu'ils ramollissent légèrement.",
+      "Ajoutez les nouilles (préalablement rincées à l'eau chaude si précuites), versez la sauce, mélangez bien et faites sauter encore 2 minutes."
+    ]
+  },
+  {
+    "id": "77",
+    "titre": "Risotto de base au Parmesan",
+    "temps_preparation_minutes": 30,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz Arborio ou Carnaroli",
+        "quantite": 150,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Bouillon de légumes chaud",
+        "quantite": 75,
+        "unite": "cl",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Parmesan râpé",
+        "quantite": 50,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Beurre froid",
+        "quantite": 30,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": 1,
+        "unite": "cuillère à soupe",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Faites revenir l'oignon finement haché dans l'huile d'olive sans coloration.",
+      "Ajoutez le riz et faites-le nacrer (remuer jusqu'à ce que les grains deviennent translucides aux bords).",
+      "Versez le bouillon chaud louche par louche, en attendant que le liquide soit absorbé avant d'en rajouter, tout en remuant constamment (environ 18 minutes).",
+      "Hors du feu, ajoutez le beurre froid coupé en dés et le parmesan, couvrez 2 minutes, puis mélangez vigoureusement pour lier le risotto."
+    ]
+  },
+  {
+    "id": "78",
+    "titre": "Salade de pommes de terre façon bistrot",
+    "temps_preparation_minutes": 25,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Pommes de terre à chair ferme",
+        "quantite": 500,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Échalote",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Moutarde forte",
+        "quantite": 1,
+        "unite": "cuillère à soupe",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Vinaigre de vin",
+        "quantite": 2,
+        "unite": "cuillères à soupe",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile neutre",
+        "quantite": 4,
+        "unite": "cuillères à soupe",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Ciboulette fraîche",
+        "quantite": 1,
+        "unite": "poignée",
+        "rayon": "Fruits & Légumes"
+      }
+    ],
+    "etapes": [
+      "Faites cuire les pommes de terre en robe des champs (avec la peau) dans une casserole d'eau salée pendant 20 minutes.",
+      "Pendant ce temps, préparez la vinaigrette en mélangeant la moutarde, le vinaigre, l'huile, du sel et du poivre.",
+      "Épluchez les pommes de terre encore tièdes, coupez-les en rondelles et mettez-les dans un saladier.",
+      "Versez la vinaigrette sur les pommes de terre tièdes pour qu'elles s'imprègnent, ajoutez l'échalote hachée et la ciboulette."
+    ]
+  },
+  {
+    "id": "79",
+    "titre": "Spaghetti Aglio e Olio",
+    "temps_preparation_minutes": 15,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Spaghetti",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Gousses d'ail",
+        "quantite": 3,
+        "unite": "pièces",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": 3,
+        "unite": "cuillères à soupe",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Piment séché",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Persil frais",
+        "quantite": 1,
+        "unite": "poignée",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Faites cuire les spaghetti dans une grande casserole d'eau salée.",
+      "Émincez l'ail et faites-le revenir doucement dans l'huile d'olive avec le piment sans le brûler.",
+      "Égouttez les pâtes en gardant un peu d'eau de cuisson.",
+      "Mélangez les spaghetti avec l'huile parfumée, ajoutez un peu d'eau de cuisson si besoin et terminez avec le persil haché."
+    ]
+  },
+  {
+    "id": "80",
+    "titre": "Pâtes au beurre et Parmesan",
+    "temps_preparation_minutes": 12,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Pâtes courtes",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Beurre",
+        "quantite": 30,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Parmesan râpé",
+        "quantite": 40,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Poivre noir",
+        "quantite": 2,
+        "unite": "pincées",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Cuisez les pâtes jusqu'à ce qu'elles soient al dente.",
+      "Égouttez-les en réservant un peu d'eau de cuisson.",
+      "Ajoutez le beurre, le parmesan et le poivre, puis mélangez jusqu'à obtenir une sauce brillante."
+    ]
+  },
+  {
+    "id": "81",
+    "titre": "Penne tomate et mozzarella",
+    "temps_preparation_minutes": 20,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Penne",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Coulis de tomate",
+        "quantite": 200,
+        "unite": "ml",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Mozzarella",
+        "quantite": 125,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": 1,
+        "unite": "cuillère à soupe",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Basilic séché",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Faites cuire les penne dans l'eau bouillante salée.",
+      "Faites revenir l'oignon haché dans l'huile, ajoutez le coulis de tomate et le basilic puis laissez mijoter 10 minutes.",
+      "Mélangez les pâtes avec la sauce et ajoutez la mozzarella en morceaux juste avant de servir."
+    ]
+  },
+  {
+    "id": "82",
+    "titre": "Pâtes jambon crème",
+    "temps_preparation_minutes": 15,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Tagliatelles",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Jambon blanc",
+        "quantite": 2,
+        "unite": "tranches",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Crème fraîche",
+        "quantite": 20,
+        "unite": "cl",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "petite pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Beurre",
+        "quantite": 10,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Poivre",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Faites cuire les tagliatelles jusqu'à ce qu'elles soient tendres.",
+      "Émincez l'oignon et le jambon puis faites-les revenir dans le beurre 3 minutes.",
+      "Ajoutez la crème et le poivre, chauffez doucement puis incorporez les pâtes égouttées."
+    ]
+  },
+  {
+    "id": "83",
+    "titre": "Gratin de pâtes tomate fromage",
+    "temps_preparation_minutes": 30,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Macaronis",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Sauce tomate",
+        "quantite": 250,
+        "unite": "ml",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Fromage râpé",
+        "quantite": 100,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "petite pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": 1,
+        "unite": "cuillère à soupe",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Herbes de Provence",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Cuisez les macaronis dans l'eau salée puis égouttez-les.",
+      "Faites revenir l'oignon haché dans l'huile, ajoutez la sauce tomate et les herbes puis laissez mijoter 8 minutes.",
+      "Mélangez les pâtes avec la sauce, versez dans un plat, couvrez de fromage râpé et enfournez 15 minutes à 200°C."
+    ]
+  },
+  {
+    "id": "84",
+    "titre": "Lasagnes simplifiées à la bolognaise",
+    "temps_preparation_minutes": 50,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Feuilles de lasagnes",
+        "quantite": 6,
+        "unite": "pièces",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Viande de bœuf hachée",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Coulis de tomate",
+        "quantite": 250,
+        "unite": "ml",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Béchamel",
+        "quantite": 250,
+        "unite": "ml",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Fromage râpé",
+        "quantite": 80,
+        "unite": "g",
+        "rayon": "Frais"
+      }
+    ],
+    "etapes": [
+      "Faites revenir l'oignon haché puis ajoutez la viande et laissez-la colorer.",
+      "Ajoutez le coulis de tomate et laissez mijoter 15 minutes.",
+      "Montez les lasagnes en alternant sauce viande, feuilles et béchamel.",
+      "Terminez avec le fromage râpé et faites cuire 30 minutes au four à 180°C."
+    ]
+  },
+  {
+    "id": "86",
+    "titre": "Pâtes au citron et parmesan",
+    "temps_preparation_minutes": 15,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Spaghetti",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Citron",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Crème fraîche",
+        "quantite": 10,
+        "unite": "cl",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Parmesan râpé",
+        "quantite": 40,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Beurre",
+        "quantite": 15,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Poivre",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Faites cuire les spaghetti dans l'eau salée.",
+      "Dans une poêle, faites fondre le beurre avec la crème, le zeste et un peu de jus de citron.",
+      "Ajoutez les pâtes égouttées, le parmesan et le poivre puis mélangez jusqu'à ce que la sauce enrobe bien les pâtes."
+    ]
+  },
+  {
+    "id": "87",
+    "titre": "Riz pilaf à l'oignon",
+    "temps_preparation_minutes": 25,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz long",
+        "quantite": 150,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "petite pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Beurre",
+        "quantite": 20,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Bouillon de légumes",
+        "quantite": 30,
+        "unite": "cl",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Faites revenir l'oignon haché dans le beurre sans coloration.",
+      "Ajoutez le riz et mélangez jusqu'à ce qu'il devienne nacré.",
+      "Versez le bouillon chaud, couvrez et laissez cuire à feu doux jusqu'à absorption complète."
+    ]
+  },
+  {
+    "id": "88",
+    "titre": "Riz à la tomate",
+    "temps_preparation_minutes": 20,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz",
+        "quantite": 150,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Coulis de tomate",
+        "quantite": 150,
+        "unite": "ml",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "petite pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": 1,
+        "unite": "cuillère à soupe",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Eau",
+        "quantite": 20,
+        "unite": "cl",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Paprika",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Faites revenir l'oignon haché dans l'huile.",
+      "Ajoutez le riz, le coulis de tomate, l'eau et le paprika.",
+      "Couvrez et laissez cuire à feu doux jusqu'à ce que le riz soit tendre et le liquide absorbé."
+    ]
+  },
+  {
+    "id": "89",
+    "titre": "Riz au poulet façon pilaf",
+    "temps_preparation_minutes": 30,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz long",
+        "quantite": 150,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Blanc de poulet",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Carotte",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Bouillon de volaille",
+        "quantite": 35,
+        "unite": "cl",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile",
+        "quantite": 1,
+        "unite": "cuillère à soupe",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Coupez le poulet en dés et faites-le dorer dans l'huile.",
+      "Ajoutez l'oignon et la carotte émincés, puis laissez revenir 3 minutes.",
+      "Ajoutez le riz, mélangez, versez le bouillon et laissez cuire à couvert jusqu'à absorption."
+    ]
+  },
+  {
+    "id": "90",
+    "titre": "Riz sauté au poulet",
+    "temps_preparation_minutes": 18,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz cuit froid",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Blanc de poulet",
+        "quantite": 150,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Œufs",
+        "quantite": 2,
+        "unite": "pièces",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Petits pois",
+        "quantite": 80,
+        "unite": "g",
+        "rayon": "Surgelés"
+      },
+      {
+        "nom": "Sauce soja",
+        "quantite": 2,
+        "unite": "cuillères à soupe",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile",
+        "quantite": 2,
+        "unite": "cuillères à soupe",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Faites cuire les œufs brouillés dans une poêle puis réservez-les.",
+      "Faites sauter le poulet en dés dans l'huile jusqu'à cuisson complète.",
+      "Ajoutez les petits pois puis le riz froid, mélangez bien et versez la sauce soja.",
+      "Remettez les œufs, mélangez 1 minute et servez chaud."
+    ]
+  },
+  {
+    "id": "91",
+    "titre": "Omurice simplifié",
+    "temps_preparation_minutes": 20,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz cuit",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Œufs",
+        "quantite": 4,
+        "unite": "pièces",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Blanc de poulet",
+        "quantite": 120,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Ketchup",
+        "quantite": 3,
+        "unite": "cuillères à soupe",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "petite pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Huile",
+        "quantite": 1,
+        "unite": "cuillère à soupe",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Faites revenir l'oignon et le poulet en petits dés dans l'huile.",
+      "Ajoutez le riz cuit et le ketchup puis mélangez jusqu'à ce que le tout soit bien chaud.",
+      "Préparez deux omelettes fines avec les œufs battus.",
+      "Déposez le riz au centre de chaque omelette, repliez et servez aussitôt."
+    ]
+  },
+  {
+    "id": "92",
+    "titre": "Gyudon (Bol de bœuf japonais)",
+    "temps_preparation_minutes": 20,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz cuit",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Bœuf émincé",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "grosse pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Sauce soja",
+        "quantite": 3,
+        "unite": "cuillères à soupe",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Sucre",
+        "quantite": 1,
+        "unite": "cuillère à soupe",
+        "rayon": "Épicerie Sucrée"
+      },
+      {
+        "nom": "Eau",
+        "quantite": 10,
+        "unite": "cl",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Émincez l'oignon et faites-le cuire quelques minutes avec l'eau, la sauce soja et le sucre.",
+      "Ajoutez le bœuf très finement tranché et laissez cuire 3 à 4 minutes.",
+      "Servez la préparation sur des bols de riz chaud."
+    ]
+  },
+  {
+    "id": "94",
+    "titre": "Curry Udon",
+    "temps_preparation_minutes": 20,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Nouilles udon",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Cubes de curry japonais",
+        "quantite": 2,
+        "unite": "pièces",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Bouillon",
+        "quantite": 50,
+        "unite": "cl",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "petite pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Carotte",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Huile",
+        "quantite": 1,
+        "unite": "cuillère à soupe",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Faites revenir l'oignon et la carotte émincés dans l'huile.",
+      "Ajoutez le bouillon et laissez cuire jusqu'à ce que les légumes soient tendres.",
+      "Incorporez les cubes de curry pour épaissir le bouillon.",
+      "Ajoutez les udon cuits, mélangez et servez bien chaud."
+    ]
+  },
+  {
+    "id": "96",
+    "titre": "Chahan japonais au porc",
+    "temps_preparation_minutes": 15,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz cuit froid",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Porc en petits dés",
+        "quantite": 120,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Œufs",
+        "quantite": 2,
+        "unite": "pièces",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Cébette",
+        "quantite": 2,
+        "unite": "pièces",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Sauce soja",
+        "quantite": 2,
+        "unite": "cuillères à soupe",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile",
+        "quantite": 2,
+        "unite": "cuillères à soupe",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Faites sauter le porc dans l'huile jusqu'à légère coloration.",
+      "Ajoutez les œufs battus et brouillez-les rapidement.",
+      "Ajoutez le riz froid, la cébette émincée et la sauce soja puis faites revenir 3 minutes en mélangeant."
+    ]
+  },
+  {
+    "id": "97",
+    "titre": "Rösti de pommes de terre",
+    "temps_preparation_minutes": 25,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Pommes de terre",
+        "quantite": 500,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "petite pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Beurre",
+        "quantite": 20,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Huile",
+        "quantite": 1,
+        "unite": "cuillère à soupe",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Poivre",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Râpez les pommes de terre et l'oignon puis pressez-les pour retirer un maximum d'eau.",
+      "Assaisonnez avec le sel et le poivre.",
+      "Faites cuire en galette dans une poêle avec beurre et huile jusqu'à obtenir une croûte dorée des deux côtés."
+    ]
+  },
+  {
+    "id": "98",
+    "titre": "Galettes de pommes de terre",
+    "temps_preparation_minutes": 20,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Pommes de terre",
+        "quantite": 400,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Œuf",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Farine",
+        "quantite": 2,
+        "unite": "cuillères à soupe",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "petite pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Huile",
+        "quantite": 2,
+        "unite": "cuillères à soupe",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Râpez les pommes de terre et l'oignon puis mélangez-les avec l'œuf et la farine.",
+      "Formez de petites galettes.",
+      "Faites-les dorer dans une poêle huilée 3 à 4 minutes de chaque côté."
+    ]
+  },
+  {
+    "id": "99",
+    "titre": "Pommes de terre rôties au four",
+    "temps_preparation_minutes": 40,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Pommes de terre",
+        "quantite": 600,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": 2,
+        "unite": "cuillères à soupe",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Ail semoule",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Herbes de Provence",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Coupez les pommes de terre en quartiers.",
+      "Mélangez-les avec l'huile, l'ail, les herbes et le sel.",
+      "Étalez-les sur une plaque et faites rôtir 30 à 35 minutes à 200°C en les retournant à mi-cuisson."
+    ]
+  },
+  {
+    "id": "100",
+    "titre": "Pommes boulangères",
+    "temps_preparation_minutes": 45,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Pommes de terre",
+        "quantite": 500,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Oignons",
+        "quantite": 2,
+        "unite": "pièces",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Bouillon",
+        "quantite": 25,
+        "unite": "cl",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Beurre",
+        "quantite": 20,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Thym séché",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Émincez les pommes de terre et les oignons.",
+      "Disposez-les en couches dans un plat beurré en salant légèrement.",
+      "Ajoutez le bouillon et le thym puis enfournez 35 minutes à 180°C."
+    ]
+  },
+  {
+    "id": "101",
+    "titre": "Poêlée de pommes de terre et saucisse",
+    "temps_preparation_minutes": 30,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Pommes de terre",
+        "quantite": 500,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Saucisses",
+        "quantite": 2,
+        "unite": "pièces",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Huile",
+        "quantite": 1,
+        "unite": "cuillère à soupe",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Persil",
+        "quantite": 1,
+        "unite": "poignée",
+        "rayon": "Fruits & Légumes"
+      }
+    ],
+    "etapes": [
+      "Coupez les pommes de terre en dés et faites-les cuire à la poêle avec l'huile pendant 15 minutes.",
+      "Ajoutez l'oignon émincé et les saucisses en rondelles.",
+      "Poursuivez la cuisson jusqu'à ce que tout soit bien doré puis terminez avec le persil."
+    ]
+  },
+  {
+    "id": "102",
+    "titre": "Croque-monsieur classique",
+    "temps_preparation_minutes": 15,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Pain de mie",
+        "quantite": 4,
+        "unite": "tranches",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Jambon blanc",
+        "quantite": 2,
+        "unite": "tranches",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Fromage râpé",
+        "quantite": 80,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Crème fraîche",
+        "quantite": 2,
+        "unite": "cuillères à soupe",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Beurre",
+        "quantite": 10,
+        "unite": "g",
+        "rayon": "Frais"
+      }
+    ],
+    "etapes": [
+      "Beurrez légèrement le pain de mie.",
+      "Garnissez avec le jambon, une partie du fromage et refermez les sandwiches.",
+      "Étalez un peu de crème et le reste de fromage sur le dessus puis faites gratiner au four 10 minutes."
+    ]
+  },
+  {
+    "id": "104",
+    "titre": "Omelette aux fines herbes",
+    "temps_preparation_minutes": 10,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Œufs",
+        "quantite": 4,
+        "unite": "pièces",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Beurre",
+        "quantite": 15,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Ciboulette",
+        "quantite": 1,
+        "unite": "poignée",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Persil",
+        "quantite": 1,
+        "unite": "poignée",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Poivre",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Battez les œufs avec le sel, le poivre et les herbes hachées.",
+      "Faites fondre le beurre dans une poêle.",
+      "Versez les œufs et cuisez l'omelette selon la texture souhaitée avant de la replier."
+    ]
+  },
+  {
+    "id": "105",
+    "titre": "Béchamel de base",
+    "temps_preparation_minutes": 10,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Beurre",
+        "quantite": 30,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Farine",
+        "quantite": 30,
+        "unite": "g",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Lait",
+        "quantite": 40,
+        "unite": "cl",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Noix de muscade",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Sel",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Poivre",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Faites fondre le beurre dans une casserole.",
+      "Ajoutez la farine et mélangez 1 minute pour former un roux.",
+      "Versez le lait progressivement en fouettant jusqu'à épaississement.",
+      "Assaisonnez avec le sel, le poivre et la muscade."
+    ]
+  },
+  {
+    "id": "107",
+    "titre": "Poulet teriyaki et riz",
+    "temps_preparation_minutes": 20,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz cuit",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Blanc de poulet",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Sauce soja",
+        "quantite": 3,
+        "unite": "cuillères à soupe",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Sucre",
+        "quantite": 1,
+        "unite": "cuillère à soupe",
+        "rayon": "Épicerie Sucrée"
+      },
+      {
+        "nom": "Huile",
+        "quantite": 1,
+        "unite": "cuillère à soupe",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Cébette",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      }
+    ],
+    "etapes": [
+      "Coupez le poulet en morceaux et faites-le dorer dans l'huile.",
+      "Ajoutez la sauce soja et le sucre puis laissez réduire jusqu'à ce que le poulet soit nappé.",
+      "Servez sur le riz chaud avec la cébette émincée."
+    ]
+  },
+  {
+    "id": "108",
+    "titre": "Katsudon simplifié",
+    "temps_preparation_minutes": 30,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz cuit",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Escalope de porc",
+        "quantite": 2,
+        "unite": "pièces",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Œufs",
+        "quantite": 2,
+        "unite": "pièces",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Chapelure",
+        "quantite": 60,
+        "unite": "g",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Farine",
+        "quantite": 40,
+        "unite": "g",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Sauce soja",
+        "quantite": 2,
+        "unite": "cuillères à soupe",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile",
+        "quantite": 3,
+        "unite": "cuillères à soupe",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Panez les escalopes avec farine, œuf battu et chapelure puis faites-les cuire à la poêle jusqu'à ce qu'elles soient dorées.",
+      "Émincez l'oignon et faites-le cuire doucement avec un peu d'eau et la sauce soja.",
+      "Coupez les escalopes en lamelles, ajoutez-les sur l'oignon puis versez un peu d'œuf battu et laissez juste prendre.",
+      "Servez sur du riz chaud."
+    ]
+  },
+  {
+    "id": "109",
+    "titre": "Poulet basquaise simplifié",
+    "temps_preparation_minutes": 35,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Blanc de poulet",
+        "quantite": 250,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Poivron rouge",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Tomates concassées",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Riz",
+        "quantite": 150,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": 1,
+        "unite": "cuillère à soupe",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Faites revenir le poulet dans l'huile jusqu'à légère coloration.",
+      "Ajoutez l'oignon et le poivron émincés puis laissez fondre 5 minutes.",
+      "Ajoutez les tomates concassées et laissez mijoter 20 minutes.",
+      "Servez avec du riz cuit à part."
+    ]
+  },
+  {
+    "id": "110",
+    "titre": "Riz au lait vanillé",
+    "temps_preparation_minutes": 35,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz rond",
+        "quantite": 100,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Lait",
+        "quantite": 50,
+        "unite": "cl",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Sucre",
+        "quantite": 40,
+        "unite": "g",
+        "rayon": "Épicerie Sucrée"
+      },
+      {
+        "nom": "Sucre vanillé",
+        "quantite": 1,
+        "unite": "sachet",
+        "rayon": "Épicerie Sucrée"
+      }
+    ],
+    "etapes": [
+      "Rincez rapidement le riz puis mettez-le dans une casserole avec le lait.",
+      "Ajoutez le sucre et le sucre vanillé puis faites cuire à feu doux en remuant régulièrement.",
+      "Laissez épaissir jusqu'à ce que le riz soit très tendre puis servez tiède ou froid."
+    ]
+  },
+  {
+    "id": 111,
+    "titre": "One Pot Pasta Épinards et Chèvre",
+    "temps_preparation_minutes": 20,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Pâtes courtes",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Pousses d'épinards",
+        "quantite": 100,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Bûche de chèvre",
+        "quantite": 100,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Oignon rouge",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Bouillon de légumes",
+        "quantite": 50,
+        "unite": "cl",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": 1,
+        "unite": "cuillère à soupe",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Émincez finement l'oignon rouge et coupez le chèvre en morceaux.",
+      "Placez les pâtes, l'oignon, le bouillon et l'huile d'olive dans une grande sauteuse.",
+      "Portez à ébullition, puis baissez le feu et laissez cuire 10 à 12 minutes en remuant souvent.",
+      "En fin de cuisson, quand le liquide est presque absorbé, ajoutez les épinards et le chèvre.",
+      "Mélangez doucement jusqu'à ce que le fromage fonde et forme une sauce crémeuse."
+    ]
+  },
+  {
+    "id": 112,
+    "titre": "One Pot Pasta Saucisse fumée et Tomate",
+    "temps_preparation_minutes": 25,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Spaghetti",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Saucisses fumées (type Montbéliard)",
+        "quantite": 2,
+        "unite": "pièces",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Tomates concassées",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Eau",
+        "quantite": 40,
+        "unite": "cl",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Herbes de Provence",
+        "quantite": 1,
+        "unite": "pincée",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Coupez les saucisses en rondelles et émincez l'oignon.",
+      "Mettez tous les ingrédients dans une grande casserole.",
+      "Faites chauffer sur feu moyen jusqu'à ébullition.",
+      "Laissez frémir pendant 12 minutes en mélangeant régulièrement avec une pince pour éviter que les pâtes ne collent.",
+      "Servez chaud dès que la sauce est bien épaisse et enrobe les pâtes."
+    ]
+  },
+  {
+    "id": 113,
+    "titre": "Tonkatsu (Porc pané japonais)",
+    "temps_preparation_minutes": 25,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Côtes de porc désossées",
+        "quantite": 2,
+        "unite": "pièces",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Farine",
+        "quantite": 3,
+        "unite": "cuillères à soupe",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Œuf",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Chapelure Panko",
+        "quantite": 80,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Chou blanc",
+        "quantite": 150,
+        "unite": "g",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Huile de friture",
+        "quantite": 10,
+        "unite": "cl",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Entaillez légèrement les bords gras des côtes de porc pour éviter qu'elles ne se rétractent, puis salez et poivrez.",
+      "Passez la viande successivement dans la farine, l'œuf battu, puis la chapelure Panko en appuyant bien.",
+      "Faites chauffer l'huile dans une poêle et faites frire les côtes 4 à 5 minutes de chaque côté jusqu'à ce qu'elles soient bien dorées.",
+      "Égouttez sur du papier absorbant, coupez en lanières et servez avec le chou blanc émincé très finement."
+    ]
+  },
+  {
+    "id": 114,
+    "titre": "Soboro Don (Bol de riz au porc haché et œuf)",
+    "temps_preparation_minutes": 15,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz blanc chaud",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Porc ou poulet haché",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Œufs",
+        "quantite": 3,
+        "unite": "pièces",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Sauce soja",
+        "quantite": 3,
+        "unite": "cuillères à soupe",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Sucre",
+        "quantite": 1,
+        "unite": "cuillère à soupe",
+        "rayon": "Épicerie Sucrée"
+      },
+      {
+        "nom": "Huile",
+        "quantite": 1,
+        "unite": "cuillère à soupe",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Battez les œufs avec une pincée de sel et de sucre. Faites-les cuire dans une poêle huilée en remuant constamment pour obtenir des œufs brouillés en très petits morceaux. Réservez.",
+      "Dans la même poêle, faites revenir la viande hachée.",
+      "Ajoutez la sauce soja et le sucre, et mélangez vigoureusement jusqu'à ce que le liquide s'évapore et que la viande soit émiettée et caramélisée.",
+      "Servez le riz dans deux bols, et recouvrez une moitié avec les œufs brouillés et l'autre moitié avec la viande hachée."
+    ]
+  },
+  {
+    "id": 115,
+    "titre": "Nikujaga (Mijoté de bœuf et pommes de terre)",
+    "temps_preparation_minutes": 35,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Bœuf émincé très fin",
+        "quantite": 150,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Pommes de terre",
+        "quantite": 3,
+        "unite": "pièces",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Carotte",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Sauce soja",
+        "quantite": 3,
+        "unite": "cuillères à soupe",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Sucre",
+        "quantite": 1,
+        "unite": "cuillère à soupe",
+        "rayon": "Épicerie Sucrée"
+      },
+      {
+        "nom": "Eau",
+        "quantite": 25,
+        "unite": "cl",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Épluchez et coupez les pommes de terre en gros cubes, la carotte en rondelles épaisses et l'oignon en lamelles.",
+      "Dans une casserole avec un peu d'huile, faites revenir l'oignon et le bœuf pendant 2 minutes.",
+      "Ajoutez les pommes de terre, les carottes, l'eau, le sucre et la sauce soja.",
+      "Portez à ébullition, couvrez et laissez mijoter à feu moyen pendant environ 20 minutes jusqu'à ce que les légumes soient tendres et le bouillon réduit."
+    ]
+  },
+  {
+    "id": 116,
+    "titre": "Poêlée de riz tex-mex",
+    "temps_preparation_minutes": 20,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz cuit",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Bœuf haché",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Haricots rouges en boîte",
+        "quantite": 150,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Maïs en boîte",
+        "quantite": 100,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Épices chili ou fajitas",
+        "quantite": 1,
+        "unite": "cuillère à soupe",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Coulis de tomate",
+        "quantite": 10,
+        "unite": "cl",
+        "rayon": "Épicerie Salée"
+      }
+    ],
+    "etapes": [
+      "Dans une grande poêle, faites revenir le bœuf haché avec les épices jusqu'à ce qu'il soit bien doré.",
+      "Ajoutez les haricots rouges rincés, le maïs égoutté et le coulis de tomate.",
+      "Laissez mijoter 5 minutes pour que les saveurs se mélangent.",
+      "Ajoutez le riz cuit, mélangez bien et laissez chauffer 3 à 4 minutes supplémentaires en remuant."
+    ]
+  },
+  {
+    "id": 117,
+    "titre": "Bowl Riz Crispy au Poulet épicé",
+    "temps_preparation_minutes": 25,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz rond précuit et refroidi",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Blanc de poulet",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Mayonnaise",
+        "quantite": 2,
+        "unite": "cuillères à soupe",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Sauce piquante (Sriracha)",
+        "quantite": 1,
+        "unite": "cuillère à café",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Huile végétale",
+        "quantite": 4,
+        "unite": "cuillères à soupe",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Cébette",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      }
+    ],
+    "etapes": [
+      "Coupez le poulet en très petits dés et faites-le cuire à la poêle. Hors du feu, mélangez-le avec la mayonnaise et la sauce piquante.",
+      "Façonnez le riz froid en petites galettes bien compactes.",
+      "Faites chauffer l'huile dans une poêle à feu moyen-fort et faites dorer les galettes de riz 4 minutes de chaque côté pour créer une croûte très croustillante.",
+      "Placez les galettes de riz croustillantes dans des assiettes, surmontez du mélange de poulet épicé et garnissez de cébette émincée."
+    ]
+  },
+  {
+    "id": 118,
+    "titre": "Poêlée de riz aux courgettes et feta",
+    "temps_preparation_minutes": 20,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz cuit",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Courgette",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Feta",
+        "quantite": 80,
+        "unite": "g",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Oignon rouge",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": 2,
+        "unite": "cuillères à soupe",
+        "rayon": "Base"
+      },
+      {
+        "nom": "Menthe ou basilic frais",
+        "quantite": 1,
+        "unite": "poignée",
+        "rayon": "Fruits & Légumes"
+      }
+    ],
+    "etapes": [
+      "Coupez la courgette en petits dés et émincez l'oignon rouge.",
+      "Faites revenir l'oignon et la courgette dans l'huile d'olive pendant environ 8 minutes, jusqu'à ce qu'ils soient tendres et dorés.",
+      "Ajoutez le riz cuit dans la poêle et faites-le sauter avec les légumes pendant 3 minutes.",
+      "Hors du feu, émiettez la feta sur le dessus, parsemez d'herbes fraîches hachées, mélangez délicatement et servez."
+    ]
+  },
+  {
+    "id": 119,
+    "titre": "One Pot Pasta Poulet et Moutarde",
+    "temps_preparation_minutes": 25,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Pâtes courtes",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Blanc de poulet",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Moutarde à l'ancienne",
+        "quantite": 2,
+        "unite": "cuillères à soupe",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Crème fraîche liquide",
+        "quantite": 10,
+        "unite": "cl",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Bouillon de volaille",
+        "quantite": 45,
+        "unite": "cl",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      }
+    ],
+    "etapes": [
+      "Coupez le poulet en cubes et émincez l'oignon.",
+      "Mettez les pâtes, le poulet, l'oignon et le bouillon dans une sauteuse.",
+      "Portez à frémissement et laissez cuire à découvert pendant environ 12 minutes en mélangeant de temps en temps.",
+      "Une fois l'eau presque totalement absorbée, retirez du feu et incorporez la crème et la moutarde.",
+      "Mélangez bien, couvrez 2 minutes pour lier la sauce et servez."
+    ]
+  },
+  {
+    "id": 120,
+    "titre": "Oyakodon express (Poulet et œuf sur riz)",
+    "temps_preparation_minutes": 20,
+    "portions_de_base": 2,
+    "ingredients": [
+      {
+        "nom": "Riz blanc chaud",
+        "quantite": 300,
+        "unite": "g",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Blanc de poulet",
+        "quantite": 200,
+        "unite": "g",
+        "rayon": "Viandes & Poissons"
+      },
+      {
+        "nom": "Œufs",
+        "quantite": 3,
+        "unite": "pièces",
+        "rayon": "Frais"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": 1,
+        "unite": "pièce",
+        "rayon": "Fruits & Légumes"
+      },
+      {
+        "nom": "Sauce soja",
+        "quantite": 3,
+        "unite": "cuillères à soupe",
+        "rayon": "Épicerie Salée"
+      },
+      {
+        "nom": "Sucre",
+        "quantite": 1,
+        "unite": "cuillère à café",
+        "rayon": "Épicerie Sucrée"
+      },
+      {
+        "nom": "Eau",
+        "quantite": 10,
+        "unite": "cl",
+        "rayon": "Base"
+      }
+    ],
+    "etapes": [
+      "Émincez finement l'oignon et coupez le poulet en petites bouchées.",
+      "Dans une petite poêle, portez à ébullition l'eau, la sauce soja et le sucre, puis ajoutez l'oignon et le poulet. Laissez cuire 6 à 7 minutes à feu moyen.",
+      "Battez les œufs très grossièrement (le blanc et le jaune ne doivent pas être parfaitement mélangés).",
+      "Versez les œufs sur le poulet frémissant, baissez le feu, couvrez et laissez prendre pendant environ 1 minute. Faites glisser le tout sur les bols de riz chaud."
+    ]
+  }
+]

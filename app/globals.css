@@ -1,0 +1,125 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-nonna-dough text-nonna-text font-body antialiased selection:bg-nonna-chianti/20;
+    
+    /* Pure CSS Faded Vichy pattern mixed with radial glow */
+    background-image: 
+      radial-gradient(circle at 50% 0%, #FDFBF7 0%, transparent 70%),
+      repeating-linear-gradient(45deg, rgba(166,44,43,0.015) 0px, rgba(166,44,43,0.015) 2px, transparent 2px, transparent 12px),
+      repeating-linear-gradient(-45deg, rgba(166,44,43,0.015) 0px, rgba(166,44,43,0.015) 2px, transparent 2px, transparent 12px);
+    background-attachment: fixed;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading tracking-tight;
+  }
+}
+
+@layer components {
+  /* Organic Border Radius Cards */
+  .card-organic {
+    @apply bg-nonna-beige border border-nonna-muted/10 shadow-warm hover:shadow-warm-hover transition-all duration-300 ease-out;
+    border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+  }
+  
+  .card-organic-sm {
+    @apply bg-nonna-beige border border-nonna-muted/10 shadow-warm transition-all duration-300 ease-out;
+    border-radius: 20px 250px 20px 250px / 250px 20px 250px 20px;
+  }
+
+  /* Tablecloth Pattern Line (used for menu ribbons etc) */
+  .tablecloth-border {
+    position: relative;
+  }
+  .tablecloth-border::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background: repeating-linear-gradient(45deg, theme('colors.nonna.chianti'), theme('colors.nonna.chianti') 10px, transparent 10px, transparent 20px);
+    opacity: 0.12;
+  }
+
+  /* Recipe Edge Tear Mask */
+  .torn-edge-mask {
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg preserveAspectRatio='none' width='100%25' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 0 L100 0 L100 85 Q90 95 80 85 T60 85 T40 85 T20 85 T0 85 Z' fill='black'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg preserveAspectRatio='none' width='100%25' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 0 L100 0 L100 85 Q90 95 80 85 T60 85 T40 85 T20 85 T0 85 Z' fill='black'/%3E%3C/svg%3E");
+    -webkit-mask-size: 100% 100%;
+    mask-size: 100% 100%;
+  }
+
+  /* Lined Paper for Shopping List */
+  .lined-paper {
+    @apply bg-nonna-beige shadow-warm relative overflow-hidden;
+    background-image: linear-gradient(#e5e7eb 1px, transparent 1px);
+    background-size: 100% 3rem; /* lines spacing */
+    background-position: 0 4rem; /* offset down */
+    border-radius: 2px 8px 2px 20px;
+  }
+  /* Red vertical margin line for paper */
+  .lined-paper::before {
+    content: '';
+    position: absolute;
+    left: 3rem;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background-color: theme('colors.nonna.chianti');
+    opacity: 0.25;
+  }
+
+  /* Giant Drop Caps for recipe steps */
+  .drop-cap {
+    @apply float-left text-nonna-chianti font-heading text-5xl leading-[0.8] mt-1 mr-4 italic font-bold opacity-80;
+  }
+
+  /* Buttons */
+  .btn-chianti {
+    @apply inline-flex items-center justify-center rounded-full bg-nonna-chianti px-6 py-3 text-sm font-bold text-white shadow-warm hover:bg-nonna-chiantidark focus:outline-none focus:ring-2 focus:ring-nonna-chianti focus:ring-offset-2 focus:ring-offset-nonna-beige transition-colors;
+  }
+  
+  .btn-olive {
+    @apply inline-flex items-center justify-center rounded-full bg-nonna-olive px-6 py-3 text-sm font-bold text-white shadow-warm hover:bg-nonna-olivedark focus:outline-none focus:ring-2 focus:ring-nonna-olive focus:ring-offset-2 focus:ring-offset-nonna-beige transition-colors;
+  }
+
+  /* Stagger delays utilities */
+  .delay-100 { animation-delay: 100ms; }
+  .delay-200 { animation-delay: 200ms; }
+  .delay-300 { animation-delay: 300ms; }
+  .delay-400 { animation-delay: 400ms; }
+  .delay-500 { animation-delay: 500ms; }
+}
+
+/* Custom Strike-through Animation (Hardware Accelerated) */
+.strike-line {
+  position: relative;
+  display: inline-block;
+}
+.strike-line::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: -2px;
+  right: -2px;
+  height: 2px;
+  background-color: theme('colors.nonna.chianti');
+  border-radius: 2px;
+  transform: translateY(-50%) rotate(-2deg) scaleX(0);
+  transform-origin: left center;
+  opacity: 0.85;
+  transition: transform 0.35s cubic-bezier(0.25, 1, 0.5, 1);
+}
+.strike-line.is-checked::after {
+  transform: translateY(-50%) rotate(-2deg) scaleX(1);
+}
+
+/* Fix for safe area inset across the app */
+.safe-p-bottom {
+  padding-bottom: max(6rem, calc(4rem + env(safe-area-inset-bottom)));
+}
